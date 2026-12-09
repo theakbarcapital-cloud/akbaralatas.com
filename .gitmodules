@@ -10,4 +10,4 @@
 [submodule "DASHBOARD KONTEN GENERATOR"]
 	path = DASHBOARD KONTEN GENERATOR
 	url = git@github.com:dev-sukashawarma/studioakbar.git
-	branch = drama-ustad-ai
+	branch = main
