@@ -1,0 +1,49 @@
+[
+  {
+    "created_at": "2026-11-27T09:32:42.51833Z",
+    "display_name": "GPT Image 2.6",
+    "id": "58750e30-a979-4904-a253-4e23eb796897",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093242_58750e30-a979-4904-a253-4e23eb796897_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "f126307f-72e3-4d1b-a7b7-18251d75fccb",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/f126307f-72e3-4d1b-a7b7-18251d75fccb_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "5ff074e2-d07f-4182-9411-29491109c210",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/5ff074e2-d07f-4182-9411-29491109c210_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "e8bde3e3-725b-4869-a12d-d250da05c9d9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/e8bde3e3-725b-4869-a12d-d250da05c9d9_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 and Image 2 are real photographs of the man: copy his real face exactly, with real skin texture, visible pores, slight unevenness of skin tone, natural stubble, real hair strands, and his black rectangular glasses. Image 3 shows his face from a three-quarter angle. A real live-action film frame, shot on ARRI Alexa 35 with a 35mm lens, natural film grain, true-to-life proportions, natural relaxed expression (no exaggerated grin). World: a sleeping city at 3 a.m. Wide night shot of dark apartment blocks under a deep blue sky with a crescent moon; every window is dark except one warmly lit window in the center. Inside that window he sits in a maroon polo wearing a headset, typing replies on a laptop, and small glowing chat bubbles float out of the window into the night like lanterns. Blue and amber color contrast. Exactly one person. No text, no captions, no logos, no watermark, no mirrors or reflections showing extra people. Not an illustration, not a 3D render, not CGI, no airbrushed or plastic skin, no beauty filter. No logos on clothing.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093242_58750e30-a979-4904-a253-4e23eb796897.png",
+    "status": "completed"
+  }
+]

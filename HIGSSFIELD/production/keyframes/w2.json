@@ -1,0 +1,49 @@
+[
+  {
+    "created_at": "2026-11-27T09:32:38.939795Z",
+    "display_name": "GPT Image 2.6",
+    "id": "4754649d-ebbb-44e6-bb53-97077bd60213",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093238_4754649d-ebbb-44e6-bb53-97077bd60213_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "45461e2b-9657-4283-82fa-b56e73c0958a",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/45461e2b-9657-4283-82fa-b56e73c0958a_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "7ba53da5-09d3-49e2-9729-90da97d6e38b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/7ba53da5-09d3-49e2-9729-90da97d6e38b_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "e0061a13-dbd4-422e-a463-4a2286a09b4b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/e0061a13-dbd4-422e-a463-4a2286a09b4b_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 and Image 2 are real photographs of the man: copy his real face exactly, with real skin texture, visible pores, slight unevenness of skin tone, natural stubble, real hair strands, and his black rectangular glasses. Image 3 shows his face from a three-quarter angle. A real live-action film frame, shot on ARRI Alexa 35 with a 35mm lens, natural film grain, true-to-life proportions, natural relaxed expression (no exaggerated grin). World: black-and-white 1940s film noir, high contrast monochrome. He wears a trench coat and a fedora over his glasses, leaning over a wooden office desk at night and holding a large magnifying glass over a printed customer review that shows one filled star out of five. Behind him a rain-streaked window, venetian blind shadows across the wall, a desk lamp. Medium shot, low key lighting. Exactly one person. Entire image in black and white. No text, no captions, no logos, no watermark, no mirrors or reflections showing extra people. Not an illustration, not a 3D render, not CGI, no airbrushed or plastic skin, no beauty filter. No logos on clothing.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093238_4754649d-ebbb-44e6-bb53-97077bd60213.png",
+    "status": "completed"
+  }
+]

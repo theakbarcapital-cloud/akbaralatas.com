@@ -1,0 +1,5 @@
+Image 1 is the start frame. Image 2 is Akbar, the man with black rectangular glasses; keep his face exactly as in Image 2.
+GLOBAL STYLE: black-and-white 1940s film noir, high-contrast monochrome, rain on the window, venetian blind shadows, desk lamp.
+0-4s — Shot 1: Slow push-in toward the desk. Akbar in a trench coat and fedora leans closer and moves the magnifying glass slowly across the printed one-star review, narrowing his eyes like a detective who just found a clue. Rain streaks run down the window behind him.
+AUDIO: soft rain and a quiet room tone only. No music.
+No subtitles, no captions, no on-screen text. Exactly one person in frame. No mirror, glass, or reflection showing an extra copy.

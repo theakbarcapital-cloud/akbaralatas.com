@@ -1,0 +1,39 @@
+[
+  {
+    "created_at": "2026-11-27T09:19:55.097506Z",
+    "display_name": "Nano Banana Pro",
+    "id": "9486d7c6-956d-44dd-b5d1-51ca0b27a0ce",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_091955_9486d7c6-956d-44dd-b5d1-51ca0b27a0ce_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "e194b9f1-619a-4df5-b778-83d2a221be80",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/e194b9f1-619a-4df5-b778-83d2a221be80_resize.jpg"
+        },
+        {
+          "id": "f42d4df9-fe3b-4b6d-be0a-4fb0e8ac14b1",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/f42d4df9-fe3b-4b6d-be0a-4fb0e8ac14b1_resize.jpg"
+        },
+        {
+          "id": "464717c4-240d-45f4-bc74-e86d02bb02b9",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/464717c4-240d-45f4-bc74-e86d02bb02b9_resize.jpg"
+        }
+      ],
+      "prompt": "Image 1 and Image 2 are real photographs of the man: copy his real face exactly, with real skin texture, visible pores, slight unevenness of skin tone, natural stubble, real hair strands, and his black rectangular glasses. Image 3 shows his face from a three-quarter angle.\nA real live-action film frame, shot on ARRI Alexa 35 with a 35mm lens at f/2.8, natural film grain, true-to-life proportions. He sits at a wooden desk in a warm Indonesian creator studio, wearing a plain maroon polo shirt, raising his right hand in a small casual wave and giving a relaxed, natural half-smile, the way a real person greets a friend on a video call. Medium shot at chest height, soft window light from the left, warm practical lamps on wooden shelves with books and plants behind him, shallow depth of field.\nNot an illustration, not a 3D render, not CGI, not a painting, no airbrushed or plastic skin, no exaggerated expression, no beauty filter.\nExactly one person. No text, no captions, no logos.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_091955_9486d7c6-956d-44dd-b5d1-51ca0b27a0ce.png",
+    "status": "completed"
+  }
+]

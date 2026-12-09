@@ -1,0 +1,49 @@
+[
+  {
+    "created_at": "2026-11-27T09:32:38.003462Z",
+    "display_name": "GPT Image 2.6",
+    "id": "5335f410-c9b5-4958-96a4-8eee768f9919",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093238_5335f410-c9b5-4958-96a4-8eee768f9919_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "823c2bb6-e375-4450-af65-5f33cc1dd347",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/823c2bb6-e375-4450-af65-5f33cc1dd347_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "1730b7cd-9e3d-476f-b2e1-90ac03b66b72",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/1730b7cd-9e3d-476f-b2e1-90ac03b66b72_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "2cf40ea1-87dc-4488-b9da-150639915818",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/2cf40ea1-87dc-4488-b9da-150639915818_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 and Image 2 are real photographs of the man: copy his real face exactly, with real skin texture, visible pores, slight unevenness of skin tone, natural stubble, real hair strands, and his black rectangular glasses. Image 3 shows his face from a three-quarter angle. A real live-action film frame, shot on ARRI Alexa 35 with a 35mm lens, natural film grain, true-to-life proportions, natural relaxed expression (no exaggerated grin). An endless long hallway lined with many doors on both sides, stretching to a bright vanishing point; each door is slightly open and glows with a different world inside (night city, noir, rocket, cartoon, mountain, library and new unknown worlds). Several men, all the same person from the reference images in maroon polos, walk toward the doors carrying cardboard boxes labeled BARU. Wide symmetrical shot from a high angle, polished floor, warm glow. Every man has the same face. No other text except BARU on the boxes. No mirrors or reflections. Not an illustration, not a 3D render, not CGI, no airbrushed or plastic skin, no beauty filter. No logos on clothing.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093238_5335f410-c9b5-4958-96a4-8eee768f9919.png",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,10 @@
+services:
+  akbaralatas-bot:
+    build: .
+    container_name: akbaralatas_telegram_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./media:/app/media

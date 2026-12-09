@@ -1,0 +1,92 @@
+[
+  {
+    "created_at": "2026-11-27T09:46:11.925792Z",
+    "display_name": "Seedance 2.5",
+    "id": "48dbe075-5f04-45a1-907f-1b2f9e7fb51d",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 12,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "8ff6f4e1-4e6e-475a-aaa8-b944113e2b3d",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/8ff6f4e1-4e6e-475a-aaa8-b944113e2b3d.png"
+          },
+          "role": "start_image"
+        },
+        {
+          "data": {
+            "id": "ad028d32-a47b-435f-9daa-7ca292671ec9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/ad028d32-a47b-435f-9daa-7ca292671ec9_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "a21b8cc4-c405-4d23-9720-5df57a4ddf13",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/a21b8cc4-c405-4d23-9720-5df57a4ddf13_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "59c99468-255e-44c6-8b83-31aa57a22c82",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/59c99468-255e-44c6-8b83-31aa57a22c82.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "d18da007-22db-4474-b04f-31b88ea88581",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/d18da007-22db-4474-b04f-31b88ea88581.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "61e6f3f8-5d8f-4a12-8285-e946efe20290",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/61e6f3f8-5d8f-4a12-8285-e946efe20290.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "190e8bb5-5a8d-4c6d-ad7a-298c4abf7cf5",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/190e8bb5-5a8d-4c6d-ad7a-298c4abf7cf5.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Image 1 is the start frame: a flat 2D cartoon rocket marked ADS flying up through a cartoon sky. Images 2 and 3 are real photographs of Akbar: copy his real face exactly in the live-action shots (real skin texture, pores, stubble, curly black hair, black rectangular glasses). Image 4 shows how Akbar looks as a flat 2D cartoon character (keep this cartoon design in Shot 1). Image 5 shows World 5, Image 6 shows World 6, Image 7 shows the hallway of doors: match their look exactly.\n0-3s — Shot 1, flat 2D cartoon world in clean vector animation style (Image 1 and Image 4): the cartoon rocket zooms up and out of frame; the camera tilts down past fluffy clouds to cartoon Akbar on a green hill, who snaps a clapperboard shut and grins; then the camera tilts back up into the big cartoon sun until it fills the frame. Match cut on the sun.\n3-6s — Shot 2, real live-action footage from here on (ARRI Alexa 35, natural film grain, true-to-life skin), World 5 (Image 5): the cartoon sun becomes the real sun over a sea of clouds at a mountain summit. Akbar stands perfectly still beside a camera on a tripod while clouds and the sun race across the sky in fast timelapse around him. The camera drifts down into the rolling clouds. Match cut on the clouds.\n6-9s — Shot 3, World 6 (Image 6): the clouds become the glowing pages of a large open book in Akbar's hands in a giant magical library; glowing words rise from the pages and turn into small floating pictures of a mountain, a sunrise and a city. Books fly up and away from the camera.\n9-12s — Shot 4, the hallway (Image 7): the camera pulls far back and rises to reveal an endless hallway lined with glowing open doors, each showing a different world. Several men who are all Akbar, in maroon polos, walk toward the doors carrying cardboard boxes labeled BARU. Every man has the same real face.\nExactly one person in shots 1 to 3. Shots 2 to 4 must look like real live-action footage, not animation, no plastic skin. AUDIO: natural sound effects only (whoosh of the rocket, wind on the mountain, pages fluttering, footsteps in the hallway). No music. No speech.\nNo subtitles, no captions, no on-screen text except ADS on the rocket and BARU on the boxes. No mirror or reflection showing extra copies.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1468176026,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_094611_48dbe075-5f04-45a1-907f-1b2f9e7fb51d.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_094611_48dbe075-5f04-45a1-907f-1b2f9e7fb51d_thumbnail.webp"
+  }
+]

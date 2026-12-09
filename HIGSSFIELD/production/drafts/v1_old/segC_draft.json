@@ -1,0 +1,76 @@
+[
+  {
+    "created_at": "2026-11-27T09:12:04.280095Z",
+    "display_name": "Seedance 2.5",
+    "id": "b01ae5b2-a0e0-4452-9996-cc8687b49ae7",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 12,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "80f7d776-bd78-44e9-846f-564c94bd36a9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/80f7d776-bd78-44e9-846f-564c94bd36a9.png"
+          },
+          "role": "start_image"
+        },
+        {
+          "data": {
+            "id": "9d704520-1c41-4353-97c6-d9bc767458f2",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/9d704520-1c41-4353-97c6-d9bc767458f2_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "84ac9643-e075-4a36-8e02-eae26b152da8",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/84ac9643-e075-4a36-8e02-eae26b152da8.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "772248a0-3c36-4041-94ee-d2da2af7c610",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/772248a0-3c36-4041-94ee-d2da2af7c610.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "4516096f-9c21-4000-9d5a-4f579efc8d93",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/4516096f-9c21-4000-9d5a-4f579efc8d93.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Image 1 is the start frame (World 4, flat 2D cartoon world). Image 2 is Akbar's face reference: keep his exact face and black rectangular glasses in every shot. Image 3 shows World 5, Image 4 shows World 6, Image 5 shows the hallway of doors; match their look.\nGLOBAL STYLE: fast montage of different worlds connected by match cuts on objects, always the same man (Akbar).\n0-3s — Shot 1, World 4, flat 2D cartoon world (Image 1), clean vector animation style: cartoon Akbar snaps the clapperboard shut and grins at the camera; the cartoon sun shines big in the sky. The camera tilts up into the cartoon sun until it fills the frame. Match cut on the sun.\n3-6s — Shot 2, World 5, real mountain summit above a sea of clouds at golden hour (Image 3), photorealistic: the cartoon sun becomes the real sun. Akbar stands perfectly still beside a camera on a tripod while clouds and the sun race across the sky in fast timelapse around him. The camera drifts down into the rolling clouds. Match cut on the clouds.\n6-9s — Shot 3, World 6, giant magical library (Image 4), photorealistic: the clouds become the pages of a large open book in Akbar's hands. Glowing words rise from the pages and turn into small floating pictures of a mountain, a sunrise and a city. Books fly up and away from the camera.\n9-12s — Shot 4, the hallway of doors (Image 5): the camera pulls far back and rises to reveal an endless hallway lined with glowing open doors, each showing a different world. Several men who are all the same person as Image 2, in maroon polos, walk toward the doors carrying cardboard boxes labeled BARU. Every man has the same face.\nExactly one person in shots 1 to 3. AUDIO: natural sound effects only (wind on the mountain, pages fluttering, footsteps in the hallway). No music. No speech.\nNo subtitles, no captions, no on-screen text except BARU on the boxes. No mirror or reflection showing extra copies.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 468684430,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_091204_b01ae5b2-a0e0-4452-9996-cc8687b49ae7.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_091204_b01ae5b2-a0e0-4452-9996-cc8687b49ae7_thumbnail.webp"
+  }
+]

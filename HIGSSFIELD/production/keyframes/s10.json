@@ -1,0 +1,49 @@
+[
+  {
+    "created_at": "2026-11-27T09:32:45.689044Z",
+    "display_name": "GPT Image 2.6",
+    "id": "23bd42c7-6f1d-4609-bdba-ae7cbe16de4a",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093245_23bd42c7-6f1d-4609-bdba-ae7cbe16de4a_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "1be6ea42-045e-40b7-aa9d-12baefada58f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/1be6ea42-045e-40b7-aa9d-12baefada58f_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "3f62c8cc-93b6-4054-b981-7b3b93f850cd",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/3f62c8cc-93b6-4054-b981-7b3b93f850cd_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "54123567-0b3b-45be-bd4c-d7404885872c",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/54123567-0b3b-45be-bd4c-d7404885872c_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 and Image 2 are real photographs of the man: copy his real face exactly, with real skin texture, visible pores, slight unevenness of skin tone, natural stubble, real hair strands, and his black rectangular glasses. Image 3 shows his face from a three-quarter angle. A real live-action film frame, shot on ARRI Alexa 35 with a 35mm lens, natural film grain, true-to-life proportions, natural relaxed expression (no exaggerated grin). At the end of the long hallway of doors, he stands beside one large open door that glows with warm white light, holding the door open with one hand and warmly beckoning the viewer in with the other, smiling straight into the camera. Behind him, slightly out of focus, a few men who are the same person wave cheerfully. Medium shot. No text, no captions, no logos, no watermark, no mirrors or reflections showing extra people. Not an illustration, not a 3D render, not CGI, no airbrushed or plastic skin, no beauty filter. No logos on clothing.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093245_23bd42c7-6f1d-4609-bdba-ae7cbe16de4a.png",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "created_at": "2026-11-27T09:46:09.930679Z",
+    "display_name": "Seedance 2.5",
+    "id": "dc7c8296-ef43-4cca-b201-400a66ccdbf6",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 11,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "34efa94f-2774-40ea-ac71-9aba68c0c50a",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/34efa94f-2774-40ea-ac71-9aba68c0c50a.png"
+          },
+          "role": "start_image"
+        },
+        {
+          "data": {
+            "id": "cf8f9228-5f1d-4b91-b88c-18579eca77e0",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/cf8f9228-5f1d-4b91-b88c-18579eca77e0_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "09190f84-3cfe-4268-9841-70c250fab600",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/09190f84-3cfe-4268-9841-70c250fab600_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "975c6c6c-4b3b-4ba3-9784-42d8a29e2cb5",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/975c6c6c-4b3b-4ba3-9784-42d8a29e2cb5.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "48b128d6-7d6b-4ab5-b8ef-dc8b57454ea4",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/48b128d6-7d6b-4ab5-b8ef-dc8b57454ea4.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "c7b18cc5-2c3f-4637-9565-84b94ee78832",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/c7b18cc5-2c3f-4637-9565-84b94ee78832.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "Image 1 is the start frame (the studio at night). Images 2 and 3 are real photographs of Akbar: copy his real face exactly in every shot (real skin texture, pores, natural stubble, curly black hair, black rectangular glasses). Image 4 shows World 1, Image 5 shows World 2, Image 6 shows World 3: match their look exactly.\nGLOBAL STYLE: real live-action footage, shot on ARRI Alexa 35, 35mm lens, natural film grain, true-to-life skin and proportions, natural relaxed expressions. Not animation, not illustration, not 3D, no plastic skin. Fast montage of different worlds connected by match cuts on objects. Exactly one person in every shot, always Akbar.\n0-2s — Shot 1, studio (Image 1): Akbar sits overwhelmed at the cluttered desk, right hand pressed to his temple, sighing. The camera pushes in fast toward the smartphone glowing with chat notifications until the screen fills the frame. Match cut.\n2-5s — Shot 2, World 1 (Image 4): the glowing screen becomes the only lit window in a dark sleeping city under a crescent moon. Akbar in a headset calmly types replies on a laptop inside the window; small glowing chat bubbles drift out into the night. Slow push-in toward the window. Match cut on the window.\n5-8s — Shot 3, World 2 (Image 5), black-and-white 1940s film noir: the window becomes a rain-streaked office window with venetian-blind shadows. Akbar in a trench coat and fedora slides a large magnifying glass across a printed one-star review, narrowing his eyes. The camera pushes into the round lens. Match cut on the lens.\n8-11s — Shot 4, World 3 (Image 6), retro rocket mission control: the round lens becomes a round console screen. Akbar in a headset presses the big orange button with a confident smile; on the big screen a rocket marked ADS lifts off and a line chart climbs. The camera tilts up with the rocket until the rocket rises through the top center of the frame.\nAUDIO: room tone and natural sound effects only (rain in the noir shot, launch rumble at the end). No music. No speech.\nNo subtitles, no captions, no on-screen text except ADS on the rocket. No mirror, glass or reflection showing an extra copy.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 442273371,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_094609_dc7c8296-ef43-4cca-b201-400a66ccdbf6.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_094609_dc7c8296-ef43-4cca-b201-400a66ccdbf6_thumbnail.webp"
+  }
+]

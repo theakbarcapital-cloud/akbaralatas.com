@@ -1,0 +1,466 @@
+{
+  "id": "ep02",
+  "title": "15 Menit di Hari Jumat",
+  "createdAt": "2026-12-02",
+  "schedule": {
+    "day": 2,
+    "date": "2026-12-04"
+  },
+  "status": "ide",
+  "brief": {
+    "question": "Amalan hari Jumat apa yang bisa dikerjain sambil kerja?",
+    "pattern": "#3 Kebiasaan yang terungkap",
+    "message": "",
+    "cta": "Komen \"Jumat\"",
+    "character": "Dimas",
+    "format": "B · Narasi + caption per kata, ±60 dtk, 4 shot video + gambar + zoom",
+    "synopsis": "Dimas mengantar paket sepanjang Jumat. Di setiap lampu merah bibirnya bergerak pelan. Di akhir terungkap ia membaca shalawat dan mencicil Al-Kahfi dari HP di sela antaran.",
+    "hook": "Dimas di atas motor di lampu merah, bibirnya bergerak cepat tanpa suara → teks layar \"Tiap lampu merah, bibirnya komat-kamit.\" · Narasi: \"Orang kira dia mengomel. Padahal dia sedang mengejar sesuatu.\"",
+    "references": "perbanyak shalawat di hari Jumat (HR. Abu Dawud no. 1047); keutamaan membaca Al-Kahfi di hari Jumat (HR. Al-Hakim) (cek ustadz)"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "title": "Hook",
+      "type": "video",
+      "screenText": "Tiap lampu merah, bibirnya komat-kamit.",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s1/img_v1.jpg",
+          "note": "Google Flow · 16.12.05",
+          "addedAt": "2026-12-02T09:12:05.507Z"
+        },
+        {
+          "file": "aset/ep02/s1/img_v2.jpg",
+          "note": "Google Flow · 16.12.06",
+          "addedAt": "2026-12-02T09:12:06.227Z"
+        },
+        {
+          "file": "aset/ep02/s1/img_v3.jpg",
+          "note": "Google Flow · 16.56.34",
+          "addedAt": "2026-12-02T09:56:34.176Z"
+        },
+        {
+          "file": "aset/ep02/s1/img_v4.jpg",
+          "note": "Google Flow · 16.56.34",
+          "addedAt": "2026-12-02T09:56:34.991Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 5,
+      "visual": "Lampu merah di jalan besar dekat Gang Melati, pagi terik. Medium close-up dari depan-samping: Dimas duduk di atas motor matic hitam-abu Dimas yang berhenti, kaki menapak aspal, helm terbuka, hoodie marun dan tas kurir oranye, kotak paket di jok belakang. Bibirnya bergerak cepat tanpa suara, mata menatap lurus ke depan, wajah serius. Timer lampu merah 45 detik terlihat buram di latar. Kamera statis, push-in sangat tipis.",
+      "voice": "NARASI: Orang kira dia mengomel. Padahal dia sedang mengejar sesuatu.",
+      "sfx": "Klakson bersahutan, mesin motor idle; tanpa musik pelan, langsung ketukan perkusi tipis",
+      "targetSec": 5,
+      "selectedImage": "aset/ep02/s1/img_v4.jpg"
+    },
+    {
+      "id": "s2",
+      "title": "Jumat pagi di kos",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s2/img_v1.jpg",
+          "note": "Google Flow · 16.13.13",
+          "addedAt": "2026-12-02T09:13:13.270Z"
+        },
+        {
+          "file": "aset/ep02/s2/img_v2.jpg",
+          "note": "Google Flow · 16.13.13",
+          "addedAt": "2026-12-02T09:13:13.974Z"
+        },
+        {
+          "file": "aset/ep02/s2/img_v3.jpg",
+          "note": "Google Flow · 16.57.34",
+          "addedAt": "2026-12-02T09:57:35.106Z"
+        },
+        {
+          "file": "aset/ep02/s2/img_v4.jpg",
+          "note": "Google Flow · 16.57.36",
+          "addedAt": "2026-12-02T09:57:36.177Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Kamar kos Dimas jam 06.10, cahaya pagi dari jendela berteralis. Dua puluh tiga paket bertumpuk di lantai, masing-masing bertempel resi. Dimas berjongkok memakai hoodie marun dan tas kurir oranye sambil memegang lembar daftar antaran. Kalender dinding menandai 'Jumat 4'. Wide shot sedikit dari atas.",
+      "voice": "NARASI: Jumat, jam enam pagi. Dua puluh tiga paket harus sampai sebelum Maghrib.",
+      "sfx": "Ambience pagi, burung, suara lakban",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "out",
+      "selectedImage": "aset/ep02/s2/img_v3.jpg"
+    },
+    {
+      "id": "s3",
+      "title": "Lewat gerobak Raka",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s3/img_v1.jpg",
+          "note": "Google Flow · 16.21.21",
+          "addedAt": "2026-12-02T09:21:22.235Z"
+        },
+        {
+          "file": "aset/ep02/s3/img_v2.jpg",
+          "note": "Google Flow · 16.21.22",
+          "addedAt": "2026-12-02T09:21:23.036Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Mulut Gang Melati pagi hari. Dimas mengikat tumpukan paket di jok motor matic hitam-abu Dimas dengan tali karet. Di latar, Raka di gerobak kopinya mengangkat tangan menyapa, uap mengepul dari termos. Medium shot, hangat.",
+      "voice": "NARASI: Dia berangkat sebelum kopi Raka sempat matang.",
+      "sfx": "Tali karet ditarik, sapaan samar, motor distarter",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "in",
+      "selectedImage": "aset/ep02/s3/img_v1.jpg"
+    },
+    {
+      "id": "s4",
+      "title": "Lampu merah kedua",
+      "type": "video",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s4/img_v1.jpg",
+          "note": "Google Flow · 16.22.29",
+          "addedAt": "2026-12-02T09:22:29.426Z"
+        },
+        {
+          "file": "aset/ep02/s4/img_v2.jpg",
+          "note": "Google Flow · 16.22.30",
+          "addedAt": "2026-12-02T09:22:30.700Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 5,
+      "visual": "Perempatan siang, panas. Close-up dari samping: Dimas berhenti di lampu merah, HP terpasang di holder setang dengan layar putih polos (diisi saat editing dengan halaman mushaf Surat Al-Kahfi). Matanya melirik layar sebentar lalu kembali ke depan, bibirnya bergerak pelan dan teratur. Timer lampu di latar menghitung mundur. Kamera statis.",
+      "voice": "NARASI: Lampu merah kedua. Empat puluh lima detik. Bibirnya bergerak lagi.",
+      "sfx": "Detak timer lampu, knalpot, angin panas",
+      "targetSec": 5,
+      "selectedImage": "aset/ep02/s4/img_v1.jpg"
+    },
+    {
+      "id": "s5",
+      "title": "Dikira kesal",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s5/img_v1.jpg",
+          "note": "Google Flow · 16.23.37",
+          "addedAt": "2026-12-02T09:23:37.951Z"
+        },
+        {
+          "file": "aset/ep02/s5/img_v2.jpg",
+          "note": "Google Flow · 16.23.38",
+          "addedAt": "2026-12-02T09:23:38.753Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Lampu merah yang sama. Pengendara ojol di sebelah Dimas, helm hijau polos tanpa logo, menoleh dan melirik heran ke arah Dimas yang bibirnya bergerak. Two-shot dari depan, Dimas di kanan frame, fokus ke wajah heran si ojol.",
+      "voice": "NARASI: Pengemudi di sebelahnya melirik. Dikira dia sedang kesal.",
+      "sfx": "Klakson pendek",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "in",
+      "selectedImage": "aset/ep02/s5/img_v1.jpg"
+    },
+    {
+      "id": "s6",
+      "title": "Paket kesembilan",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s6/img_v1.jpg",
+          "note": "Google Flow · 16.24.45",
+          "addedAt": "2026-12-02T09:24:45.842Z"
+        },
+        {
+          "file": "aset/ep02/s6/img_v2.jpg",
+          "note": "Google Flow · 16.24.46",
+          "addedAt": "2026-12-02T09:24:46.562Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Teras rumah pelanggan, siang. Pintu pagar besi baru saja ditutup dari dalam, tangan pelanggan masih terlihat di celah. Dimas berdiri memotret bukti antaran dengan HP, tetap tersenyum kecil. Medium shot.",
+      "voice": "NARASI: Paket kesembilan. Pintunya ditutup tanpa terima kasih. Dia tetap tersenyum.",
+      "sfx": "Pagar besi menutup, kunci diputar",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "out",
+      "selectedImage": "aset/ep02/s6/img_v1.jpg"
+    },
+    {
+      "id": "s7",
+      "title": "Selepas Jumatan",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s7/img_v1.jpg",
+          "note": "Google Flow · 16.26.05",
+          "addedAt": "2026-12-02T09:26:05.434Z"
+        },
+        {
+          "file": "aset/ep02/s7/img_v2.jpg",
+          "note": "Google Flow · 16.26.06",
+          "addedAt": "2026-12-02T09:26:06.131Z"
+        },
+        {
+          "file": "aset/ep02/s7/img_v3.jpg",
+          "note": "Google Flow · 16.58.36",
+          "addedAt": "2026-12-02T09:58:36.164Z"
+        },
+        {
+          "file": "aset/ep02/s7/img_v4.jpg",
+          "note": "Google Flow · 16.58.36",
+          "addedAt": "2026-12-02T09:58:36.917Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Halaman masjid kampung kecil yang sederhana khas Jakarta selepas shalat Jumat, jam 12.40. Deretan motor terparkir, motor matic hitam-abu Dimas ada di antaranya. Dimas memakai kembali helm di samping teman kurirnya yang tertawa sambil menunjuk mulutnya sendiri, seolah bertanya. Dimas hanya tersenyum. Medium two-shot.",
+      "voice": "NARASI: Selepas Jumatan, teman kurirnya bertanya. Kenapa dia ngedumel terus di jalan?",
+      "sfx": "Riuh jamaah bubar, mesin motor dinyalakan",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "in",
+      "selectedImage": "aset/ep02/s7/img_v3.jpg"
+    },
+    {
+      "id": "s8",
+      "title": "Khutbah tiga minggu lalu",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s8/img_v1.jpg",
+          "note": "Google Flow · 16.59.33",
+          "addedAt": "2026-12-02T09:59:33.931Z"
+        },
+        {
+          "file": "aset/ep02/s8/img_v2.jpg",
+          "note": "Google Flow · 16.59.34",
+          "addedAt": "2026-12-02T09:59:35.013Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Kilas balik, dalam masjid kampung kecil yang sederhana khas Jakarta saat khutbah Jumat tiga minggu lalu, cahaya siang masuk dari jendela samping. Dimas duduk bersila di shaf tengah masih berhoodie marun dan tas kurir oranye, helm di pangkuan, menatap ke arah mimbar. Khatib berpeci putih terlihat buram di mimbar latar belakang. Medium shot dari samping belakang Dimas, warna sedikit pudar khas kenangan.",
+      "voice": "NARASI: Tiga minggu lalu, khatib menyebut dua amalan Jumat: perbanyak shalawat, dan baca Al-Kahfi.",
+      "sfx": "Gema suara khatib samar dan teredam, kipas angin masjid; hening 0,5 dtk sebelum narasi",
+      "targetSec": 5,
+      "stillSec": 5,
+      "stillZoom": "out",
+      "selectedImage": "aset/ep02/s8/img_v1.jpg"
+    },
+    {
+      "id": "s9",
+      "title": "Reaksi Dimas",
+      "type": "video",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s9/img_v1.jpg",
+          "note": "Google Flow · 16.36.08",
+          "addedAt": "2026-12-02T09:36:08.610Z"
+        },
+        {
+          "file": "aset/ep02/s9/img_v2.jpg",
+          "note": "Google Flow · 16.36.09",
+          "addedAt": "2026-12-02T09:36:09.469Z"
+        },
+        {
+          "file": "aset/ep02/s9/img_v3.jpg",
+          "note": "Google Flow · 17.00.30",
+          "addedAt": "2026-12-02T10:00:30.505Z"
+        },
+        {
+          "file": "aset/ep02/s9/img_v4.jpg",
+          "note": "Google Flow · 17.00.31",
+          "addedAt": "2026-12-02T10:00:31.319Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 5,
+      "visual": "Masih kilas balik, dalam masjid kampung kecil yang sederhana khas Jakarta yang sama. Close-up wajah Dimas dari depan-samping, cahaya siang lembut dari jendela. Ia mendengarkan, napasnya melambat, lalu tersenyum kecil dan mengangguk pelan sambil melirik hoodie marunnya. Kamera statis, wajah tetap di dalam frame.",
+      "voice": "NARASI: Ternyata ada amalan yang bisa ikut dibawa di jalan.",
+      "sfx": "Musik hangat masuk perlahan, nasheed vokal tipis",
+      "targetSec": 5,
+      "selectedImage": "aset/ep02/s9/img_v3.jpg"
+    },
+    {
+      "id": "s10",
+      "title": "Rahasia di bibirnya",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s10/img_v1.jpg",
+          "note": "Google Flow · 16.37.16",
+          "addedAt": "2026-12-02T09:37:16.282Z"
+        },
+        {
+          "file": "aset/ep02/s10/img_v2.jpg",
+          "note": "Google Flow · 16.37.16",
+          "addedAt": "2026-12-02T09:37:17.054Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Kembali ke lampu merah, sore. Extreme close-up profil bibir Dimas yang bergerak pelan, helm terbuka, cahaya matahari sore keemasan. Tangan tetap di setang, mata menatap lampu lalu lintas.",
+      "voice": "NARASI: Setiap lampu merah, dia bershalawat.",
+      "sfx": "Bisikan shalawat sangat pelan, lalu tenggelam di musik",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "out",
+      "selectedImage": "aset/ep02/s10/img_v1.jpg"
+    },
+    {
+      "id": "s11",
+      "title": "Al-Kahfi selesai",
+      "type": "still",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s11/img_v1.jpg",
+          "note": "Google Flow · 16.38.38",
+          "addedAt": "2026-12-02T09:38:39.131Z"
+        },
+        {
+          "file": "aset/ep02/s11/img_v2.jpg",
+          "note": "Google Flow · 16.38.39",
+          "addedAt": "2026-12-02T09:38:39.836Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "visual": "Depan pagar rumah pelanggan terakhir, langit jingga jam 17.05. Dimas menyerahkan paket ke-23 kepada seorang ibu yang tersenyum. HP di tangan kirinya berlayar putih (diisi saat editing: 'Al-Kahfi · ayat 110 · selesai'). Medium shot hangat.",
+      "voice": "NARASI: Paket kedua puluh tiga sampai. Al-Kahfinya selesai di ayat seratus sepuluh.",
+      "sfx": "Ucapan terima kasih samar, azan Maghrib sangat jauh",
+      "targetSec": 4,
+      "stillSec": 4,
+      "stillZoom": "in",
+      "selectedImage": "aset/ep02/s11/img_v1.jpg"
+    },
+    {
+      "id": "s12",
+      "title": "Penutup (gema hook)",
+      "type": "video",
+      "screenText": "Bukan mengomel. Bershalawat.",
+      "highlight": true,
+      "imagePrompt": "",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [],
+      "images": [
+        {
+          "file": "aset/ep02/s12/img_v1.jpg",
+          "note": "Google Flow · 16.40.01",
+          "addedAt": "2026-12-02T09:40:01.619Z"
+        },
+        {
+          "file": "aset/ep02/s12/img_v2.jpg",
+          "note": "Google Flow · 16.40.02",
+          "addedAt": "2026-12-02T09:40:02.223Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 6,
+      "visual": "Lampu merah yang sama dengan hook, kini senja keemasan. Komposisi sama seperti shot 1: Dimas di atas motor matic hitam-abu Dimas yang berhenti, bibirnya masih bergerak pelan, lalu ia tersenyum tipis. Lampu kota mulai menyala. Kamera statis, push-in sangat tipis.",
+      "voice": "NARASI: Tiap lampu merah, bibirnya masih komat-kamit. Sekarang kamu tahu kenapa.",
+      "sfx": "Musik naik penuh lalu berhenti tepat di kata terakhir",
+      "targetSec": 6,
+      "selectedImage": "aset/ep02/s12/img_v1.jpg"
+    }
+  ],
+  "ending": {
+    "enabled": true,
+    "ayatAr": "",
+    "ayatId": "Sesungguhnya di antara hari-hari kalian yang paling utama adalah hari Jumat, maka perbanyaklah shalawat kepadaku pada hari itu.",
+    "surah": "HR. Abu Dawud no. 1047",
+    "ctaTitle": "Punya pertanyaan yang sama?",
+    "ctaHighlight": "Tanya Ustad AI",
+    "ctaSub": "Tanya amalan Jumat yang bisa dibawa sambil kerja.",
+    "button": "Tanya Ustad AI, gratis",
+    "store": "Download di Play Store",
+    "ayatSec": 4,
+    "endSec": 3
+  },
+  "appAnswer": "",
+  "rev": 36
+}

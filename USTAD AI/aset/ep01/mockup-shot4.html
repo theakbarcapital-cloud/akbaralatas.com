@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Mockup Shot 4</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0B4A35; --green-2:#13623F; --gold:#D9A93A; --gold-soft:#F3E3B5;
+    --cream:#F7F2E6; --ink:#1E2A24; --muted:#6B7A72;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#fff}
+  body{width:1080px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);}
+  .header{display:flex;align-items:center;gap:28px;padding:70px 56px 40px;border-bottom:3px solid #EEF0EC;background:#fff}
+  .header img{width:120px;height:120px;border-radius:30px}
+  .title{font-size:52px;font-weight:800;color:var(--green);letter-spacing:-.5px}
+  .sub{font-size:30px;color:var(--muted);margin-top:6px;display:flex;align-items:center;gap:12px}
+  .dot{width:16px;height:16px;border-radius:50%;background:#2DBE6C}
+  .chat{padding:56px 48px 80px;display:flex;flex-direction:column;gap:44px}
+  .time{align-self:center;font-size:26px;color:var(--muted);background:#F2F4F1;padding:10px 26px;border-radius:30px}
+  .user{align-self:flex-end;max-width:820px;background:var(--green);color:#fff;font-size:40px;line-height:1.45;
+        padding:34px 40px;border-radius:44px 44px 12px 44px;font-weight:500}
+  .bot-row{display:flex;gap:22px;align-items:flex-start}
+  .bot-row img{width:84px;height:84px;border-radius:22px;flex:none;margin-top:6px}
+  .bot{max-width:880px;background:var(--cream);font-size:38px;line-height:1.55;padding:38px 42px;
+       border-radius:12px 44px 44px 44px;border:2px solid #ECE3CC}
+  .bot b{color:var(--green)}
+  .ayat{margin:28px 0 8px;padding:26px 30px;background:#fff;border-left:10px solid var(--gold);border-radius:16px;
+        font-family:'Lora',Georgia,serif;font-style:italic;font-size:39px;line-height:1.5;color:var(--green)}
+  .src-title{font-size:28px;font-weight:700;color:var(--muted);margin:30px 0 14px;letter-spacing:.5px;text-transform:uppercase}
+  .chips{display:flex;flex-direction:column;gap:14px}
+  .chip{display:flex;align-items:center;gap:16px;background:#fff;border:2px solid var(--gold-soft);border-radius:20px;
+        padding:16px 22px;font-size:30px;font-weight:600;color:var(--green)}
+  .chip i{font-style:normal;font-size:32px}
+  p+p{margin-top:24px}
+  .typing{display:none;background:var(--cream);border:2px solid #ECE3CC;border-radius:12px 44px 44px 44px;padding:34px 40px;gap:16px}
+  .typing span{width:22px;height:22px;border-radius:50%;background:var(--green);opacity:.55;display:inline-block;margin-right:14px}
+  .typing span:nth-child(2){opacity:.8}.typing span:nth-child(3){opacity:1;margin-right:0}
+  body.is-typing .bot{display:none}
+  body.is-typing .typing{display:block}
+</style>
+<script>if(location.hash==='#typing'){document.documentElement.classList.add('t');addEventListener('DOMContentLoaded',()=>document.body.classList.add('is-typing'))}</script>
+</head>
+<body>
+  <div class="header">
+    <img src="../../lgoo.jpeg" alt="">
+    <div>
+      <div class="title">Ustad AI</div>
+      <div class="sub"><span class="dot"></span>Menjawab dengan rujukan kitab</div>
+    </div>
+  </div>
+
+  <div class="chat">
+    <div class="time">Hari ini, 23.47</div>
+
+    <div class="user">Mau ambil pinjol berbunga harian buat modal buka kedai kopi. Boleh nggak menurut Islam?</div>
+
+    <div class="bot-row">
+      <img src="../../lgoo.jpeg" alt="">
+      <div class="typing"><span></span><span></span><span></span></div>
+      <div class="bot">
+        <p>Pinjaman yang mensyaratkan bunga, termasuk pinjol berbunga harian, tergolong <b>riba</b> yang dilarang dalam Islam.</p>
+        <div class="ayat">"...Allah telah menghalalkan jual beli dan mengharamkan riba."</div>
+        <div class="src-title">Rujukan</div>
+        <div class="chips">
+          <div class="chip"><i>📖</i>QS. Al-Baqarah: 275</div>
+          <div class="chip"><i>📜</i>Ijtima Ulama Komisi Fatwa MUI 2021 tentang pinjaman online</div>
+        </div>
+        <p style="margin-top:34px">Sebagai gantinya, kamu bisa <b>mulai dari modal yang ada</b>, atau mencari <b>kerja sama bagi hasil (musyarakah)</b> dengan orang yang kamu percaya.</p>
+        <p>Semoga Allah mudahkan usahamu dan memberinya keberkahan. 🤲</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

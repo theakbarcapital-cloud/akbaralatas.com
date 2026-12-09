@@ -1,0 +1,24 @@
+[
+  {
+    "created_at": "2026-11-27T08:27:30.956368Z",
+    "display_name": "GPT Image 2.6",
+    "id": "6778e537-1b88-4fb8-a3ab-fa59da93a268",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082730_6778e537-1b88-4fb8-a3ab-fa59da93a268_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Cinematic film still, 16:9. A friendly Indonesian man around 30 years old, short black hair, light stubble, wearing a dark olive overshirt over a black t-shirt, sits relaxed at a wooden desk in a warm creator studio. He looks straight into the camera, smiling warmly, one hand raised in a small welcoming gesture, as if saying hello. Medium shot at chest height. Background: wooden shelves with books and small plants, warm tungsten practical lamps, soft window light from the left, shallow depth of field. Realistic, natural skin, warm color grade. No text, no captions, no logos.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082730_6778e537-1b88-4fb8-a3ab-fa59da93a268.png",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,15 @@
+REFERENCES:
+Image 1 and Image 2 are real photographs of Akbar: copy his real face exactly in every shot (real skin texture, pores, natural stubble, curly black hair, black rectangular glasses).
+Image 3 shows his face from a three-quarter angle.
+Image 4 is his real studio: use this exact studio, desk and camera framing for Shot 1.
+Images 5, 6, 7 and 8 are rough pencil storyboard sketches for Shots 1, 2, 3 and 4. Use them ONLY for composition, camera angle and what happens. Do NOT copy their pencil drawing style, their sketch faces, their clothing or any text in them.
+
+GLOBAL STYLE: real live-action footage, shot on ARRI Alexa 35, 35mm lens, natural film grain, true-to-life skin and proportions, natural relaxed expressions. Not animation, not illustration, not 3D render, no plastic or airbrushed skin. He wears a plain maroon polo with no logo unless a costume is described. Exactly one person in every shot.
+
+0-2s — Shot 1 (composition from Image 5, studio from Image 4): late evening in the studio, desk buried in papers and sticky notes. Akbar sits overwhelmed with his right hand pressed to his temple, tired eyes, sighing. The camera pushes in fast toward the smartphone on the desk glowing with chat notifications until the screen fills the frame. Match cut.
+2-5s — Shot 2 (composition from Image 6): the glowing screen becomes the only lit window in a dark sleeping city of apartment blocks under a crescent moon. Inside the window Akbar, wearing a headset, calmly types replies on a laptop; small glowing chat bubbles drift out of the window into the night. Slow push-in toward the window. Match cut on the window.
+5-8s — Shot 3 (composition from Image 7), black-and-white 1940s film noir: the window becomes a rain-streaked office window with venetian-blind shadows. Akbar in a trench coat and fedora leans over the desk and slides a large magnifying glass across a printed one-star review, narrowing his eyes. The camera pushes into the round lens. Match cut on the lens.
+8-11s — Shot 4 (composition from Image 8), retro 1960s rocket mission control: the round lens becomes a round console screen. Akbar in a headset presses a big orange button with a confident smile; on the big screen a rocket marked ADS lifts off and a line chart climbs. The camera tilts up with the rocket until the rocket rises through the top center of the frame.
+
+AUDIO: room tone and natural sound effects only (rain in the noir shot, launch rumble at the end). No music. No speech.
+No subtitles, no captions, no on-screen text except ADS on the rocket. No mirror, glass or reflection showing an extra copy.

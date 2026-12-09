@@ -1,0 +1,33 @@
+[
+  {
+    "created_at": "2026-11-27T08:28:54.373162Z",
+    "display_name": "GPT Image 2.6",
+    "id": "0eb983f4-e48c-47d0-871e-21d1e04c83ec",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082854_0eb983f4-e48c-47d0-871e-21d1e04c83ec_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "1170a2f2-c823-4493-8d15-dba4f15859ab",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/1170a2f2-c823-4493-8d15-dba4f15859ab.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Use the man and the studio in the reference image: same face, same dark olive overshirt over black t-shirt, same warm wooden creator studio with shelves, plants and tungsten lamps. Cinematic film still, 16:9, realistic, warm color grade. The man still sits at his desk, looking surprised, while a second identical copy of him (same face, same clothes) appears beside him, mid-step, as if stepping sideways out of his body, with a faint soft light trail. The copy wears a headset and is already replying to chats on a smartphone. Static medium-wide shot. Exactly two men, both the same person, never three. No text, no captions, no logos, no mirrors or reflections showing extra people.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082854_0eb983f4-e48c-47d0-871e-21d1e04c83ec.png",
+    "status": "completed"
+  }
+]

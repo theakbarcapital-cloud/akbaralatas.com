@@ -1,0 +1,324 @@
+{
+  "id": "ep01",
+  "title": "Satu Klik",
+  "createdAt": "2026-12-01",
+  "brief": {
+    "question": "Pinjol berbunga untuk modal usaha, boleh nggak?",
+    "pattern": "#2 Hampir salah langkah",
+    "message": "Rezeki halal lebih berkah walau mulai dari kecil",
+    "cta": "Komen \"halal\"",
+    "character": "Raka",
+    "format": "A · Tanpa dialog, teks di layar + musik, 9:16, ±30 dtk",
+    "synopsis": "Raka (28), penjual kopi keliling yang ingin membuka kedai, sudah tinggal satu klik dari mencairkan pinjol 10 juta berbunga harian. Ada yang mengganjal di hatinya, jadi ia bertanya ke Ustad AI. Jawabannya membuat ia membatalkan pinjaman dan memilih mulai dari gerobak kecil. Delapan bulan kemudian, kedainya ramai.",
+    "hook": "telunjuk gemetar di atas tombol \"Ajukan sekarang\" → teks layar \"Tinggal satu klik. 10 juta cair.\" · notifikasi HP berbunyi",
+    "references": "QS. Al-Baqarah: 275; QS. Ath-Thalaq: 2–3 (cek ustadz)"
+  },
+  "shots": [
+    {
+      "id": "s1",
+      "title": "Satu klik",
+      "type": "video",
+      "screenText": "Tinggal satu klik. 10 juta cair.",
+      "highlight": false,
+      "imagePrompt": "Same character Raka from the reference images, 3D animated family-film style, cinematic lighting. Night inside a small, simple rented room in Jakarta with a bare brick wall, a wall calendar, a small shelf with books and a barred window showing city lights. Medium close-up from the front at chest height. Raka holds a smartphone in one hand on the left side of the frame, the screen angled toward the camera, his fingers wrapped around the back and edges of the phone so the whole screen is clearly visible and not covered by any finger. With the index finger of his other hand he points toward the screen, hovering just above it, almost touching it. The phone screen is a plain blank bright white glow with no text and no icons. His face is in sharp focus in three-quarter view on the right side of the frame, lit only by the cool glow of the screen, eyes looking down at the phone screen: anxious expression, brows drawn together, lips slightly parted. He wears his olive-green t-shirt and black peci; the small mole under his eye and his thin moustache and short chin beard are visible. Dark room with deep blue shadows. Vertical 9:16 composition, the phone, hand and face in the upper two-thirds of the frame, the lower third kept dark and simple for on-screen text. No text, no logos, no watermark.",
+      "motionPrompt": "First, his index finger slowly moves toward the phone screen, trembling slightly. Then it stops just above the screen and hovers, hesitating, as he blinks and his worried brows tighten. Finally, he swallows nervously and his finger pulls back a little. Static camera with only a very subtle slow push-in, his whole face stays inside the frame. Keep the face, hands and outfit exactly the same as the input image, the phone screen stays plain white, no morphing, smooth natural motion.",
+      "refs": [
+        "raka_closeup.png",
+        "raka_kostumB.png",
+        "raka_ekspresi.png"
+      ],
+      "qc": [
+        {
+          "label": "Jempol tidak menyentuh layar dan jumlah jarinya normal (5)",
+          "done": true
+        },
+        {
+          "label": "Layar benar-benar polos, tanpa tulisan atau ikon acak",
+          "done": true
+        },
+        {
+          "label": "Peci dan kaos zaitun terlihat, wajah masih bisa dikenali sebagai Raka",
+          "done": true
+        },
+        {
+          "label": "Rasio 9:16",
+          "done": true
+        },
+        {
+          "label": "Kalau tangan terlihat aneh, generate ulang. Tangan adalah bagian yang paling sering rusak, dan Seedance akan memperparahnya saat bergerak",
+          "done": true
+        }
+      ],
+      "images": [],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 5,
+      "notes": "",
+      "visual": "Malam di kamar kos sempit. Raka memegang HP, layar terang menerangi wajah cemasnya; telunjuk melayang di atas tombol \"Ajukan sekarang\" pinjol fiktif Rp10.000.000.",
+      "targetSec": 5,
+      "sfx": "Notifikasi HP; musik tegang tipis",
+      "voice": ""
+    },
+    {
+      "id": "s2",
+      "title": "Mimpi kedai kopi",
+      "type": "video",
+      "screenText": "Tabungannya habis. Mimpinya: punya kedai kopi.",
+      "highlight": false,
+      "imagePrompt": "Same character Raka from the reference images, wearing his work outfit: plain olive-green t-shirt, beige canvas apron with a small brown coffee-bean logo, black jeans and black peci. 3D animated family-film style, cinematic lighting. Late evening inside an empty, unfinished small rented shop space in Jakarta: bare grey cement walls, a dusty tiled floor, a rolling metal shutter half open at the back showing the dark street, and a simple red-and-white sign reading \"DISEWAKAN\" leaning against the wall. A single bare warm light bulb hangs from the ceiling, the corners of the room fall into shadow. Medium shot from the front at eye level: Raka sits on an upturned blue plastic crate in the centre of the frame, next to his old, slightly worn wooden coffee push-cart with a thermos and a few glasses on it. He holds a thin stack of worn Indonesian rupiah banknotes in both hands in front of his chest, looking down at the money with a tired, worried expression. His face is clearly visible and well lit by the bulb, with the small mole under his eye, thin moustache and short chin beard. Leave space around him on all sides; his head and peci are well inside the frame. Vertical 9:16 composition, Raka and the cart in the upper two-thirds, the lower third kept as simple dark floor for on-screen text. No other people, no logos, no watermark.",
+      "motionPrompt": "First, Raka slowly counts the last few banknotes, moving them one by one with his fingers. Then he stops, holds the small stack still and lets out a long sigh, his shoulders dropping. Finally, he slowly lifts his head and gazes ahead into the empty room with a hopeful but worried expression. The light bulb sways very slightly. Camera: a slow, steady dolly-in straight toward Raka throughout the whole clip, starting from the wide view of the empty shop and ending as a medium close-up of his face and hands, keeping him centred, smooth cinematic movement, no shaking. Keep the face, hands and outfit exactly the same as the input image, no morphing, smooth natural motion.",
+      "refs": [
+        "raka_master.png",
+        "raka_closeup_A.png"
+      ],
+      "qc": [
+        {
+          "label": "Celemek ada logo biji kopi, peci, dan kaos zaitun (kostum A)",
+          "done": true
+        },
+        {
+          "label": "Jari pada kedua tangan yang memegang uang normal",
+          "done": true
+        },
+        {
+          "label": "Wajah terang dan cukup besar untuk dikenali, tidak terlalu dekat ke tepi",
+          "done": true
+        },
+        {
+          "label": "Gerobak tidak menutupi tubuh Raka",
+          "done": true
+        },
+        {
+          "label": "Sepertiga bawah kosong/sederhana",
+          "done": true
+        }
+      ],
+      "images": [],
+      "takes": [],
+      "trimIn": 3,
+      "trimOut": 8,
+      "notes": "",
+      "visual": "Ruko kosong bertulisan \"DISEWAKAN\". Raka duduk di peti plastik di samping gerobak lamanya, menghitung lembaran uang lusuh.",
+      "targetSec": 5,
+      "sfx": "Dengung lampu, helaan napas",
+      "voice": ""
+    },
+    {
+      "id": "s3",
+      "title": "Hatinya mengganjal",
+      "type": "video",
+      "screenText": "Tapi hatinya mengganjal...",
+      "highlight": false,
+      "imagePrompt": "Same character Raka from the reference images, wearing his home outfit: plain olive-green t-shirt, grey checkered sarong and black peci, no apron. 3D animated family-film style, cinematic lighting. Night, the same small rented room as before: bare brick wall, a wall calendar, a small shelf with books and a barred window showing distant city lights. Medium shot from the front, camera slightly below eye level: Raka sits on a thin mattress on the floor with his back against the brick wall, knees slightly raised, holding his smartphone loosely in both hands at chest height with the screen facing him (the screen is not visible to the camera). He has turned his head toward the barred window on the right side of the frame, his face in clear three-quarter view: brows furrowed in doubt, lips pressed together, a heavy, uncertain expression. Cool blue moonlight from the window lights the side of his face, a faint warm glow from the phone lights his chin from below. His face is clearly visible with the small mole under his eye, thin moustache and short chin beard. Raka is in the centre of the frame with space around him on all sides, his head and peci well inside the frame. Vertical 9:16 composition, Raka in the upper two-thirds, the lower third kept as a simple dark floor and mattress edge for on-screen text. No text, no logos, no watermark.",
+      "motionPrompt": "First, Raka keeps staring toward the window, deep in thought, blinking slowly. Then he slowly lowers the phone onto his lap, closes his eyes and exhales deeply, his shoulders sinking. Finally, he opens his eyes with a calmer, thoughtful look and slowly lowers his gaze toward the phone in his lap. Camera: a slow, steady dolly-in toward Raka throughout the clip, from the medium shot to a medium close-up of his face and shoulders, keeping him centred, smooth cinematic movement, no shaking. Keep the face, hands and outfit exactly the same as the input image, the phone screen stays facing him and not visible, no morphing, smooth natural motion.",
+      "refs": [
+        "raka_closeup.png",
+        "raka_kostumB.png"
+      ],
+      "qc": [
+        {
+          "label": "Kostum B: kaos zaitun, sarung kotak abu (motif sama dengan `raka_kostumB.png`), peci, **tanpa celemek**",
+          "done": true
+        },
+        {
+          "label": "Ruangan mirip shot 1",
+          "done": true
+        },
+        {
+          "label": "Wajah tiga perempat terlihat jelas, tahi lalat ada",
+          "done": true
+        },
+        {
+          "label": "Jari kedua tangan normal, layar HP tidak terlihat",
+          "done": true
+        },
+        {
+          "label": "Sepertiga bawah sederhana/gelap",
+          "done": true
+        }
+      ],
+      "images": [],
+      "takes": [],
+      "trimIn": 3,
+      "trimOut": 7,
+      "notes": "",
+      "visual": "Kembali ke kamar. Raka menurunkan HP perlahan, menatap jendela, memejamkan mata, lalu menatap HP lagi.",
+      "targetSec": 4,
+      "sfx": "Hening, detak jam",
+      "voice": ""
+    },
+    {
+      "id": "s4",
+      "title": "Shot Ustad AI",
+      "type": "clip",
+      "screenText": "",
+      "highlight": false,
+      "imagePrompt": "First-person point-of-view shot through Raka's own eyes, looking down at his smartphone at night. 3D animated family-film style, cinematic lighting. We see only his two hands and forearms from his own viewpoint, holding the smartphone upright in the centre of the frame at a comfortable reading distance, the screen facing the viewer straight on, flat and not tilted, filling about half of the frame height. The phone screen is a plain blank white glow with no text and no icons, softly lit, not overexposed, with a thin dark phone frame clearly visible around it. His fingers hold only the sides and back of the phone, every finger clearly visible and natural, no finger covering the screen. Below the phone, out of focus, his lap is covered by a dark navy checkered sarong with thin white lines, sitting on a grey cushion. The edges of the frame are a dark room with a hint of brick wall, cool blue night tones, the screen glow gently lighting his hands. No face visible. Vertical 9:16 composition, the phone in the upper-middle of the frame, the lower third kept dark and simple for on-screen text. No text, no logos, no watermark.",
+      "motionPrompt": "First-person view: the hands hold the phone steady while reading, with only slight natural movement from breathing; the phone drifts very gently closer as if he leans in to read more carefully. The screen stays plain white and flat toward the camera the whole time, no text appears. Smooth, no shaking. Keep the hands, phone and sarong exactly the same as the input image, no face appears, no morphing, smooth natural motion.",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Tidak ada wajah, sudut benar-benar dari mata Raka",
+          "done": true
+        },
+        {
+          "label": "Layar putih polos, datar menghadap kamera, bingkai HP terlihat",
+          "done": true
+        },
+        {
+          "label": "Tidak ada jari di atas layar, jumlah jari normal",
+          "done": true
+        },
+        {
+          "label": "Sarung kotak-kotak gelap terlihat di bawah",
+          "done": true
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/ep01/ep01_shot4_img.jpg"
+        }
+      ],
+      "takes": [
+        {
+          "file": "aset/ep01/ep01_shot4_final.mp4",
+          "note": "Render Remotion Shot4 (mockup Ustad AI ter-tracking)",
+          "duration": 5,
+          "width": 1080,
+          "height": 1920,
+          "audio": "mute"
+        }
+      ],
+      "trimIn": 0,
+      "trimOut": 5,
+      "notes": "",
+      "selectedTake": "aset/ep01/ep01_shot4_final.mp4",
+      "selectedImage": "aset/ep01/ep01_shot4_img.jpg",
+      "visual": "POV tangan Raka mengetik pertanyaan di Ustad AI; jawaban muncul lengkap dengan dalil QS. Al-Baqarah 275 dan sumbernya. Layar di-zoom hingga terbaca.",
+      "targetSec": 5,
+      "sfx": "Bunyi ketik, notifikasi jawaban",
+      "voice": ""
+    },
+    {
+      "id": "s5",
+      "title": "Tanpa riba",
+      "type": "video",
+      "screenText": "Dia memilih mulai dari yang kecil. Tanpa riba.",
+      "highlight": true,
+      "imagePrompt": "Same character Raka from the reference images, wearing his work outfit: plain olive-green t-shirt, beige canvas apron with a small brown coffee-bean logo, black jeans and black peci. 3D animated family-film style, cinematic lighting. Early morning on a quiet Jakarta street corner, soft golden sunrise light, a few shophouses and a motorbike parked in the soft-focus background. Medium shot from the front at eye level: Raka stands in the centre of the frame behind his small, freshly cleaned wooden coffee push-cart, the same cart as before but now tidy, with a new hand-painted wooden sign reading \"Kopi Raka\" on the front of the cart. On top of the cart sits a traditional vintage manual lever espresso machine with polished brass and chrome, a long wooden- handled lever pointing upward, a clear glass placed under its spout. Raka stands behind the machine with one hand resting on the top of the lever, about to pull it down, smiling warmly and hopefully. On the left edge of the frame, a first customer is seen from behind and slightly to the side (shoulder and back of the head only, no face visible), waiting. Raka's face is clearly visible and well lit with the small mole under his eye, thin moustache and short chin beard. Space around him on all sides, his head and peci well inside the frame. Vertical 9:16 composition, Raka and the cart in the upper two-thirds, the lower third kept as simple pavement for on-screen text. No other text, no logos, no watermark.",
+      "motionPrompt": "First, Raka slowly pours hot water from the steel kettle in a thin, steady circle into the pour-over dripper, steam rising, and dark coffee drips into the glass below. Then he sets the kettle down on the cart, lifts the glass with the coffee and holds it out toward the customer with a warm smile and a small respectful nod. Finally, he looks at the customer with a quiet, hopeful smile as the morning light grows warmer. Camera: a slow, steady dolly-in toward Raka throughout the clip, from the medium shot to a medium shot of his upper body and the cart top, keeping him centred, smooth cinematic movement, no shaking. Keep the face, hands, kettle and outfit exactly the same as the input image, the customer stays seen from behind, no morphing, smooth natural motion.",
+      "refs": [
+        "raka_master.png",
+        "raka_closeup_A.png"
+      ],
+      "qc": [
+        {
+          "label": "Kostum A lengkap (celemek berlogo, peci, kaos zaitun)",
+          "done": true
+        },
+        {
+          "label": "Gerobak mirip shot 2",
+          "done": true
+        },
+        {
+          "label": "Mesin kopi tuas (lever) terlihat jelas, tangan di tuas normal dan tidak menyatu dengan mesin",
+          "done": true
+        },
+        {
+          "label": "Wajah pembeli tidak terlihat",
+          "done": true
+        },
+        {
+          "label": "Tulisan \"Kopi Raka\" terbaca benar",
+          "done": true
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/ep01/ep01_shot5_img.jpg"
+        }
+      ],
+      "takes": [
+        {
+          "file": "aset/uji-audio/A.mp4",
+          "note": "Uji audio A (dialog), bukan take final",
+          "duration": 8.03,
+          "width": 480,
+          "height": 854,
+          "audio": "mute"
+        }
+      ],
+      "trimIn": 2,
+      "trimOut": 6,
+      "notes": "",
+      "selectedImage": "aset/ep01/ep01_shot5_img.jpg",
+      "visual": "Pagi di mulut gang. Raka menuang kopi dari ceret di gerobak \"Kopi Raka\", menyerahkan gelas ke pembeli pertama sambil tersenyum.",
+      "targetSec": 4,
+      "sfx": "Musik menghangat, suasana jalan pagi",
+      "voice": ""
+    },
+    {
+      "id": "s6",
+      "title": "8 bulan kemudian",
+      "type": "video",
+      "screenText": "8 bulan kemudian.",
+      "highlight": false,
+      "imagePrompt": "Same character Raka from the reference images, wearing his work outfit: plain olive-green t-shirt, beige canvas apron with a small brown coffee-bean logo, black jeans and black peci. 3D animated family-film style, cinematic lighting. Bright warm afternoon. A small, cosy Indonesian coffee shop with an open front, warm wooden counter, shelves with coffee jars, string lights, and a wooden sign reading \"Kopi Raka\" above the counter, in the same hand-painted brown lettering style as the sign on his old push-cart. Medium shot from the front at eye level, from outside the counter: Raka stands in the centre of the frame behind the counter, laughing happily as he hands two glasses of iced coffee across the counter. A few happy customers stand at the left and right edges of the frame, seen from the side or from behind, some chatting, softly out of focus. Raka's face is clearly visible and well lit, with the small mole under his eye, thin moustache and short chin beard, a big joyful laugh. Space around him on all sides, his head and peci well inside the frame. Warm vibrant colours, lively atmosphere. Vertical 9:16 composition, Raka and the counter in the upper two-thirds, the lower third kept simple (the front of the counter) for on-screen text. No other text, no logos, no watermark.",
+      "motionPrompt": "First, Raka hands the two glasses across the counter with a big joyful laugh while customers chat and move gently in the background. Then he wipes his hands on his apron and laughs again with a customer. Finally, he pauses for a moment, glances slightly upward with a grateful smile and quietly mouths \"alhamdulillah\". Camera: a slow, steady dolly-in toward Raka throughout the clip, from the medium shot to a medium close-up, keeping him centred, smooth cinematic movement, no shaking. Keep the face, hands and outfit exactly the same as the input image, no morphing, smooth natural motion.",
+      "refs": [
+        "raka_master.png",
+        "aset/ep01/ep01_shot5_img.jpg"
+      ],
+      "qc": [
+        {
+          "label": "Kostum A lengkap, wajah jelas, tahi lalat ada",
+          "done": true
+        },
+        {
+          "label": "Tangan yang menyerahkan gelas normal",
+          "done": true
+        },
+        {
+          "label": "Wajah pembeli tidak menonjol atau rusak",
+          "done": true
+        },
+        {
+          "label": "Tulisan \"Kopi Raka\" terbaca benar",
+          "done": true
+        }
+      ],
+      "images": [],
+      "takes": [],
+      "trimIn": 3,
+      "trimOut": 7,
+      "notes": "",
+      "visual": "Delapan bulan kemudian: kedai kopi kecil Raka ramai pembeli, Raka melayani sambil tertawa.",
+      "targetSec": 4,
+      "sfx": "Riuh pembeli, musik naik",
+      "voice": ""
+    }
+  ],
+  "ending": {
+    "enabled": true,
+    "ayatAr": "وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+    "ayatId": "“Barangsiapa bertakwa kepada Allah, niscaya Dia akan membukakan jalan keluar baginya, dan memberinya rezeki dari arah yang tidak disangka‑sangka.”",
+    "surah": "QS. Ath-Thalaq: 2–3",
+    "ctaTitle": "Komen",
+    "ctaHighlight": "halal",
+    "ctaSub": "kalau kamu juga sedang berjuang dengan cara yang benar.",
+    "button": "Tanya Ustad AI, gratis",
+    "store": "Download di Play Store",
+    "ayatSec": 4,
+    "endSec": 3
+  },
+  "lastRender": {
+    "file": "aset/ep01/render/ep01_final_2026-12-02-07-31.mp4",
+    "at": "2026-12-02T07:32:39.058Z"
+  },
+  "schedule": {
+    "day": 1,
+    "date": "2026-12-03"
+  },
+  "status": "produksi",
+  "appAnswer": "Isi jawaban sesuai mockup shot 4 (aset/ep01/ep01_shot4_mockup.png)."
+}

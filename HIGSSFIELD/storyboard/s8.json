@@ -1,0 +1,24 @@
+[
+  {
+    "created_at": "2026-11-27T08:28:52.329198Z",
+    "display_name": "GPT Image 2.6",
+    "id": "dd2f0cc0-6c30-48f5-a554-e0868885245d",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082852_dd2f0cc0-6c30-48f5-a554-e0868885245d_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Clean end-card graphic for a website video, 16:9. Deep warm charcoal background with a subtle warm amber glow, matching a cozy creator-studio color grade. Centered large bold sans-serif wordmark: akbaralatas.com. Below it, a tagline in a friendly bold font: Pake AI Jadi Mudah. Below that, a small line: 3.600+ produk terjual. At the bottom, a rounded amber button that reads: Lihat Semua Produk. Minimal, modern, generous spacing, all text spelled exactly as given.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082852_dd2f0cc0-6c30-48f5-a554-e0868885245d.png",
+    "status": "completed"
+  }
+]

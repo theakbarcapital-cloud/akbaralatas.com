@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lp-statis",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8799", "-d", "PANDUAN-PRODUK-DIGITAL/public"],
+      "port": 8799
+    }
+  ]
+}

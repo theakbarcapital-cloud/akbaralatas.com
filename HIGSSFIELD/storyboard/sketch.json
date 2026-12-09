@@ -1,0 +1,24 @@
+[
+  {
+    "created_at": "2026-11-27T08:32:53.401084Z",
+    "display_name": "GPT Image 2.6",
+    "id": "8eb0100c-5a27-43b6-9a1a-256545967cb5",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_083253_8eb0100c-5a27-43b6-9a1a-256545967cb5_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 2160,
+      "medias": [],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "A hand-drawn film storyboard sheet on off-white paper, drawn with graphite pencil and black ink lines, loose quick sketch style with light grey marker shading and small orange marker accents. Title at the top in hand lettering: \"GUE ADA 7 — Opening akbaralatas.com (30 dtk)\". A grid of 10 numbered 16:9 panels in 2 rows of 5, each with a short handwritten caption under it. The same character in every panel: a friendly Indonesian man around 30, short black hair, light stubble, overshirt over a t-shirt.\nPanel 1, caption \"0-5s SAMBUTAN\": the man at a desk in a cozy studio, waving at the camera, speech bubble \"Halo!\".\nPanel 2, caption \"5-8s SENDIRIAN\": the same man stressed at a messy desk, phone buzzing, papers everywhere.\nPanel 3, caption \"DUNIA 1: KOTA JAM 3 PAGI — Admin WA\": a copy of him wearing a headset sits in the only lit window of a sleeping city at night, chat bubbles floating around like lanterns.\nPanel 4, caption \"DUNIA 2: DETEKTIF NOIR — PantauReview\": a copy of him in a trench coat and fedora holding a magnifying glass over a one-star review on a desk, rainy window, venetian blind shadows.\nPanel 5, caption \"DUNIA 3: RUANG KENDALI ROKET — Ads\": a copy of him at a retro mission-control console pressing a big launch button, a rocket shaped like an ad lifting off on a screen, chart arrow going up.\nPanel 6, caption \"DUNIA 4: DUNIA KARTUN 2D — Video Iklan 2D\": a copy of him drawn as a flat cartoon character inside a 2D animated world holding a clapperboard.\nPanel 7, caption \"DUNIA 5: PUNCAK GUNUNG — AI Timelapse\": a copy of him standing still beside a camera on a tripod on a mountain top while the sun and clouds swirl fast across the sky, motion arcs.\nPanel 8, caption \"DUNIA 6: PERPUSTAKAAN TERBANG — Ebook Prompt\": a copy of him in a giant magical library with floating books, words flying out of an open book and turning into pictures.\nPanel 9, caption \"23-27s KEMBALI KE STUDIO\": seven identical copies of him back in the studio each with their prop, the original in the middle leaning back with a coffee cup, speech bubble \"Lo masih sendirian?\".\nPanel 10, caption \"27-30s PENUTUP\": end card sketch with the text \"akbaralatas.com\", \"Pake AI Jadi Mudah\" and a button \"Lihat Semua Produk\".\nSmall hand-drawn arrows between panels 2 to 8 labeled \"match cut\". Clean readable handwriting, every caption spelled exactly as given.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "4k",
+      "width": 3840
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_083253_8eb0100c-5a27-43b6-9a1a-256545967cb5.png",
+    "status": "completed"
+  }
+]

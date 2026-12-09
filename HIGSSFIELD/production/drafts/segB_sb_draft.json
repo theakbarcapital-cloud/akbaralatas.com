@@ -1,0 +1,100 @@
+[
+  {
+    "created_at": "2026-11-27T09:28:22.294722Z",
+    "display_name": "Seedance 2.5",
+    "id": "38de0932-ea5c-4043-9fac-fc1749c2b385",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 11,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "37a4aad0-2f18-4c42-9c45-f255bf8d5058",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/37a4aad0-2f18-4c42-9c45-f255bf8d5058_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "b2f4a095-0a7d-457b-98de-cf1ef31c118d",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/b2f4a095-0a7d-457b-98de-cf1ef31c118d_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "3bef697d-7bf7-4173-8476-b7c18a3642ee",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/3bef697d-7bf7-4173-8476-b7c18a3642ee_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "2cb2ff16-42b3-4dfa-b4b9-391e9e5cd087",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/2cb2ff16-42b3-4dfa-b4b9-391e9e5cd087.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "a7feb81b-29f0-4569-82fd-b258b017658f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/a7feb81b-29f0-4569-82fd-b258b017658f.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "7b077520-2ffd-4072-96fc-e1343309a6e9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/7b077520-2ffd-4072-96fc-e1343309a6e9.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "04ccdacf-6960-46fa-b9b3-f4c8618034f4",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/04ccdacf-6960-46fa-b9b3-f4c8618034f4.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "b5ca5ebf-edf4-43a0-98b3-cea7e2ee0d44",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/b5ca5ebf-edf4-43a0-98b3-cea7e2ee0d44.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "REFERENCES:\nImage 1 and Image 2 are real photographs of Akbar: copy his real face exactly in every shot (real skin texture, pores, natural stubble, curly black hair, black rectangular glasses).\nImage 3 shows his face from a three-quarter angle.\nImage 4 is his real studio: use this exact studio, desk and camera framing for Shot 1.\nImages 5, 6, 7 and 8 are rough pencil storyboard sketches for Shots 1, 2, 3 and 4. Use them ONLY for composition, camera angle and what happens. Do NOT copy their pencil drawing style, their sketch faces, their clothing or any text in them.\n\nGLOBAL STYLE: real live-action footage, shot on ARRI Alexa 35, 35mm lens, natural film grain, true-to-life skin and proportions, natural relaxed expressions. Not animation, not illustration, not 3D render, no plastic or airbrushed skin. He wears a plain maroon polo with no logo unless a costume is described. Exactly one person in every shot.\n\n0-2s — Shot 1 (composition from Image 5, studio from Image 4): late evening in the studio, desk buried in papers and sticky notes. Akbar sits overwhelmed with his right hand pressed to his temple, tired eyes, sighing. The camera pushes in fast toward the smartphone on the desk glowing with chat notifications until the screen fills the frame. Match cut.\n2-5s — Shot 2 (composition from Image 6): the glowing screen becomes the only lit window in a dark sleeping city of apartment blocks under a crescent moon. Inside the window Akbar, wearing a headset, calmly types replies on a laptop; small glowing chat bubbles drift out of the window into the night. Slow push-in toward the window. Match cut on the window.\n5-8s — Shot 3 (composition from Image 7), black-and-white 1940s film noir: the window becomes a rain-streaked office window with venetian-blind shadows. Akbar in a trench coat and fedora leans over the desk and slides a large magnifying glass across a printed one-star review, narrowing his eyes. The camera pushes into the round lens. Match cut on the lens.\n8-11s — Shot 4 (composition from Image 8), retro 1960s rocket mission control: the round lens becomes a round console screen. Akbar in a headset presses a big orange button with a confident smile; on the big screen a rocket marked ADS lifts off and a line chart climbs. The camera tilts up with the rocket until the rocket rises through the top center of the frame.\n\nAUDIO: room tone and natural sound effects only (rain in the noir shot, launch rumble at the end). No music. No speech.\nNo subtitles, no captions, no on-screen text except ADS on the rocket. No mirror, glass or reflection showing an extra copy.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1626542120,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_092822_38de0932-ea5c-4043-9fac-fc1749c2b385.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_092822_38de0932-ea5c-4043-9fac-fc1749c2b385_thumbnail.webp"
+  }
+]

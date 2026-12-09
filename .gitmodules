@@ -1,0 +1,9 @@
+[submodule "Finance_OS_MVP_Tahap1/finance_os_mvp"]
+	path = Finance_OS_MVP_Tahap1/finance_os_mvp
+	url = git@github.com:dev-sukashawarma/finance-akbaralatas.git
+[submodule "PRODIG/PANDUAN-PRODUK-DIGITAL"]
+	path = PRODIG/PANDUAN-PRODUK-DIGITAL
+	url = git@github.com:dev-sukashawarma/PANDUAN-PRODUK-DIGITAL.git
+[submodule "TOOLS/IMAGESPROMPTER"]
+	path = TOOLS/IMAGESPROMPTER
+	url = https://github.com/belajarpakaiai25-admin/websitepromptimage.git

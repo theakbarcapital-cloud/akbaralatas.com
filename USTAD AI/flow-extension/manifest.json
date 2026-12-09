@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Ustad AI Studio → Google Flow",
+  "version": "0.4.0",
+  "description": "Kirim prompt shot dari dashboard Ustad AI Studio ke Google Flow dan simpan hasil gambar kembali ke dashboard.",
+  "permissions": [
+    "storage",
+    "debugger"
+  ],
+  "host_permissions": [
+    "http://localhost:4100/*",
+    "http://127.0.0.1:4100/*",
+    "https://flow.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://flow.google.com/*"
+      ],
+      "js": [
+        "page-hook.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://flow.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "panel.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}

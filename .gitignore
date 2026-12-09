@@ -1,0 +1,38 @@
+# --- Secrets (repo ini PUBLIC) ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# --- Database & data lokal ---
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+data/
+
+# --- Dependencies & build output ---
+node_modules/
+.next/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Arsip (zip bot Telegram berisi .env & database) ---
+*.zip
+
+# --- Produk digital berbayar (jangan dibagikan gratis) ---
+PRODIG/Jago Jualan Shopee Pakai AI/
+
+# --- Repo kosong yang dipakai Orca sebagai folder kerja ---
+/akbaralatas.com/
+
+# --- Lain-lain ---
+.claude/worktrees/
+.DS_Store
+Thumbs.db
+desktop.ini

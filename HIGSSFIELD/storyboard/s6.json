@@ -1,0 +1,33 @@
+[
+  {
+    "created_at": "2026-11-27T08:28:56.52818Z",
+    "display_name": "GPT Image 2.6",
+    "id": "150c2ca0-907b-4424-95ef-5e426ad70ac3",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082856_150c2ca0-907b-4424-95ef-5e426ad70ac3_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "13117329-8778-488c-9d4b-fda1330622c7",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/13117329-8778-488c-9d4b-fda1330622c7.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Use the man and the studio in the reference image: same face, same dark olive overshirt over black t-shirt, same warm wooden creator studio with shelves, plants and tungsten lamps. Cinematic film still, 16:9, realistic, warm color grade. Wide shot of the whole studio. Exactly seven men, all the same person, never eight, each busy with a different job: one with a headset on a phone, one with a magnifying glass at a monitor of star reviews, one at an ads dashboard, one with a clapperboard by a 2D animation screen, one at a camera on a tripod, one reading a book beside a laptop showing an AI chat window. The original man sits in the center, leaning back relaxed in his chair, holding a cup of coffee, smiling. No text, no captions, no logos, no mirrors or reflections showing extra people.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082856_150c2ca0-907b-4424-95ef-5e426ad70ac3.png",
+    "status": "completed"
+  }
+]

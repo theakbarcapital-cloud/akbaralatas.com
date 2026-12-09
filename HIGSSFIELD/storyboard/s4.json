@@ -1,0 +1,33 @@
+[
+  {
+    "created_at": "2026-11-27T08:28:54.635174Z",
+    "display_name": "GPT Image 2.6",
+    "id": "edd02e31-3db7-4804-9214-25082150fcfc",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082854_edd02e31-3db7-4804-9214-25082150fcfc_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "ebebca4d-1d63-4125-ae2b-48bd29586c21",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/ebebca4d-1d63-4125-ae2b-48bd29586c21.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Use the man and the studio in the reference image: same face, same dark olive overshirt over black t-shirt, same warm wooden creator studio with shelves, plants and tungsten lamps. Cinematic film still, 16:9, realistic, warm color grade. Wider shot of the studio. Four identical copies of the same man, all the same person, never five: the original at the center desk, one with a headset typing on a phone, one holding a magnifying glass up to a monitor showing a page of star-rating reviews, one pointing at a monitor showing an advertising dashboard with charts. Everyone busy. No text, no captions, no logos, no mirrors or reflections showing extra people.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082854_edd02e31-3db7-4804-9214-25082150fcfc.png",
+    "status": "completed"
+  }
+]

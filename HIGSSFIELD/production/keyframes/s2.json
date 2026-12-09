@@ -1,0 +1,49 @@
+[
+  {
+    "created_at": "2026-11-27T09:32:44.357326Z",
+    "display_name": "GPT Image 2.6",
+    "id": "e5185b02-7002-4d96-8464-30230f4ac813",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093244_e5185b02-7002-4d96-8464-30230f4ac813_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "39c669e7-6fac-42c5-8664-1231329faf30",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/39c669e7-6fac-42c5-8664-1231329faf30.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "9d9abd7f-290c-4cc9-8fb5-ae836449feb9",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/9d9abd7f-290c-4cc9-8fb5-ae836449feb9_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "15ca9b71-0876-4a6d-be9f-95a25e558a4c",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/15ca9b71-0876-4a6d-be9f-95a25e558a4c_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 is the previous shot. Recreate exactly the same shot as Image 1 for a match cut: identical camera position, lens, framing, studio, desk, chair and the man's seated position and head position. Keep his exact face and black rectangular glasses (Images 2 and 3 are real photographs of his face: copy his real skin texture, pores and stubble).\nThe only changes: it is now late evening (warm lamps on, darker window), the desk is buried in clutter (stacks of papers, sticky notes, crumpled paper, a cold coffee, a smartphone lying face up glowing with a long stack of unread chat notifications), and his mood is overwhelmed. His raised hand stays in EXACTLY the same place in the frame as the waving hand in Image 1, but now it is pressed against the side of his head at the temple, fingers in his hair, eyes tired, frowning. Same maroon polo.\nExactly one person. No text, no captions, no logos, no mirrors or reflections showing extra people. Photorealistic cinematic film still, 16:9.\nNot an illustration, not a 3D render, not CGI, no airbrushed or plastic skin, no beauty filter. No logos on clothing. Real live-action film frame, natural film grain.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093244_e5185b02-7002-4d96-8464-30230f4ac813.png",
+    "status": "completed"
+  }
+]

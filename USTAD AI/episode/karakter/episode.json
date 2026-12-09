@@ -1,0 +1,656 @@
+{
+  "id": "karakter",
+  "title": "Character & Prop Sheet Gang Melati",
+  "createdAt": "2026-12-02",
+  "schedule": {
+    "day": 0,
+    "date": "2026-12-02"
+  },
+  "status": "produksi",
+  "brief": {
+    "question": "",
+    "pattern": "",
+    "message": "",
+    "cta": "",
+    "character": "Raka, Nisa, Zahra, Bu Aminah, Pak Hasan, Dimas",
+    "format": "Sheet referensi 16:9",
+    "synopsis": "Buat master dulu, pilih ★, baru close-up (close-up memakai master sebagai referensi). Gambar ★ otomatis disalin ke karakter/<nama>.png. Detail tokoh: karakter/gang-melati.md",
+    "hook": "",
+    "references": ""
+  },
+  "shots": [
+    {
+      "id": "raka-master",
+      "title": "raka_master · Raka (turnaround)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Character turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. A young Indonesian Muslim man named Raka, 28 years old, medium build, average height, oval face with slightly defined cheekbones, friendly dark brown almond eyes, warm tan Southeast Asian skin, short neat black hair, thin moustache and short neatly trimmed chin beard, small mole under his left eye. Wearing a plain dark olive-green t-shirt, a beige canvas work apron with a small brown coffee-bean logo on the chest, black jeans, black canvas shoes and a black peci (songkok). Full body shown in four poses side by side: front view, three-quarter view, side profile, back view. Same character, same outfit, consistent proportions in every pose. No text, no labels, no logos, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Tahi lalat di bawah mata kiri ada",
+          "done": false
+        },
+        {
+          "label": "Peci hitam, kaos zaitun, celemek krem berlogo biji kopi",
+          "done": false
+        },
+        {
+          "label": "Proporsi sama di 4 pose",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/raka-master/img_v1.jpg",
+          "note": "Google Flow · 16.18.34",
+          "addedAt": "2026-12-02T09:18:35.131Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/raka-master/img_v1.jpg"
+    },
+    {
+      "id": "raka-closeup",
+      "title": "raka_closeup · Raka (wajah depan + samping)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "[use raka_master as reference] Head and shoulders close-up reference sheet of the same character Raka, 3D animated family-film style, soft even studio lighting, plain light grey background. Wearing his black peci, olive-green t-shirt and apron straps visible. Two views side by side at the same scale: front view on the left, side profile on the right. Neutral warm expression. The small mole under his left eye, thin moustache and short trimmed chin beard are clearly visible. Same face, consistent features in every view. No text, no labels.",
+      "motionPrompt": "",
+      "refs": [
+        "raka_master.png"
+      ],
+      "qc": [
+        {
+          "label": "Tahi lalat di bawah mata kiri ada",
+          "done": false
+        },
+        {
+          "label": "Wajah sama dengan master",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/raka-closeup/img_v1.jpg",
+          "note": "Google Flow · 16.19.45",
+          "addedAt": "2026-12-02T09:19:45.813Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/raka-closeup/img_v1.jpg"
+    },
+    {
+      "id": "nisa-master",
+      "title": "nisa_master · Nisa (turnaround)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Character turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. Nisa, a 29-year-old Indonesian Muslim woman, medium height, soft oval face, warm brown eyes, light tan Southeast Asian skin, a small dimple on her left cheek, gentle confident expression. Wearing a neatly pinned dusty-pink pashmina hijab fully covering her hair and neck, a cream long-sleeve blouse, a navy blazer, navy wide-leg trousers, black flat shoes and an office ID lanyard. Full body shown in four poses side by side: front view, three-quarter view, side profile, back view. Same character, same outfit, consistent proportions in every pose. No text, no labels, no logos, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Lesung pipi kiri terlihat",
+          "done": false
+        },
+        {
+          "label": "Kostum sesuai sheet, tanpa logo/teks",
+          "done": false
+        },
+        {
+          "label": "Proporsi sama di 4 pose",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/nisa-master/img_v1.jpg",
+          "note": "Google Flow · 15.40.00",
+          "addedAt": "2026-12-02T08:40:01.223Z"
+        },
+        {
+          "file": "aset/karakter/nisa-master/img_v2.jpg",
+          "note": "Google Flow · 15.44.52",
+          "addedAt": "2026-12-02T08:44:52.524Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/nisa-master/img_v1.jpg"
+    },
+    {
+      "id": "nisa-closeup",
+      "title": "nisa_closeup · Nisa (wajah depan + samping)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "[use nisa_master as reference] Head and shoulders close-up reference sheet of the same character Nisa, 3D animated family-film style, soft even studio lighting, plain light grey background. Two views side by side at the same scale: front view on the left, side profile on the right. Neutral warm expression. The small dimple on her left cheek is clearly visible. Same face, consistent features in every view. No text, no labels.",
+      "motionPrompt": "",
+      "refs": [
+        "nisa_master.png"
+      ],
+      "qc": [
+        {
+          "label": "Lesung pipi kiri terlihat",
+          "done": false
+        },
+        {
+          "label": "Wajah sama dengan master",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/nisa-closeup/img_v1.jpg",
+          "note": "Google Flow · 15.51.16",
+          "addedAt": "2026-12-02T08:51:16.515Z"
+        },
+        {
+          "file": "aset/karakter/nisa-closeup/img_v2.jpg",
+          "note": "Google Flow · 16.01.04",
+          "addedAt": "2026-12-02T09:01:05.015Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/nisa-closeup/img_v2.jpg"
+    },
+    {
+      "id": "zahra-master",
+      "title": "zahra_master · Zahra (turnaround)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Character turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. Zahra, a 7-year-old Indonesian Muslim girl, small and cute, round face with chubby cheeks, big dark sparkling eyes, light tan skin, one upper front tooth missing when she smiles. Wearing a white children's instant hijab fully covering her hair, a long-sleeve yellow dress with a small white flower pattern and pink sneakers. Full body shown in four poses side by side: front view, three-quarter view, side profile, back view. Same character, same outfit, consistent proportions in every pose. No text, no labels, no logos, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Gigi depan ompong terlihat saat tersenyum",
+          "done": false
+        },
+        {
+          "label": "Kostum sesuai sheet, tanpa logo/teks",
+          "done": false
+        },
+        {
+          "label": "Proporsi sama di 4 pose",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/zahra-master/img_v1.jpg",
+          "note": "Google Flow · 15.45.50",
+          "addedAt": "2026-12-02T08:45:51.078Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/zahra-master/img_v1.jpg"
+    },
+    {
+      "id": "zahra-closeup",
+      "title": "zahra_closeup · Zahra (wajah depan + samping)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "[use zahra_master as reference] Head and shoulders close-up reference sheet of the same character Zahra, 3D animated family-film style, soft even studio lighting, plain light grey background. Two views side by side at the same scale: front view on the left, side profile on the right. Neutral warm expression. Her missing upper front tooth (smiling slightly) is clearly visible. Same face, consistent features in every view. No text, no labels.",
+      "motionPrompt": "",
+      "refs": [
+        "zahra_master.png"
+      ],
+      "qc": [
+        {
+          "label": "Gigi depan ompong terlihat saat tersenyum",
+          "done": false
+        },
+        {
+          "label": "Wajah sama dengan master",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/zahra-closeup/img_v1.jpg",
+          "note": "Google Flow · 16.02.14",
+          "addedAt": "2026-12-02T09:02:14.138Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/zahra-closeup/img_v1.jpg"
+    },
+    {
+      "id": "aminah-master",
+      "title": "aminah_master · Bu Aminah (turnaround)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Character turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. Bu Aminah, a 58-year-old Indonesian Muslim grandmother, slightly plump, kind round face with smile lines, warm brown skin, thin gold-rimmed reading glasses on a beaded cord. Wearing a long cream khimar hijab covering her hair and chest and a loose brown gamis dress with a subtle batik pattern. Full body shown in four poses side by side: front view, three-quarter view, side profile, back view. Same character, same outfit, consistent proportions in every pose. No text, no labels, no logos, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Kacamata emas bertali ada",
+          "done": false
+        },
+        {
+          "label": "Kostum sesuai sheet, tanpa logo/teks",
+          "done": false
+        },
+        {
+          "label": "Proporsi sama di 4 pose",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/aminah-master/img_v1.jpg",
+          "note": "Google Flow · 15.46.46",
+          "addedAt": "2026-12-02T08:46:46.770Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/aminah-master/img_v1.jpg"
+    },
+    {
+      "id": "aminah-closeup",
+      "title": "aminah_closeup · Bu Aminah (wajah depan + samping)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "[use aminah_master as reference] Head and shoulders close-up reference sheet of the same character Bu Aminah, 3D animated family-film style, soft even studio lighting, plain light grey background. Two views side by side at the same scale: front view on the left, side profile on the right. Neutral warm expression. Her thin gold-rimmed reading glasses on a beaded cord are clearly visible. Same face, consistent features in every view. No text, no labels.",
+      "motionPrompt": "",
+      "refs": [
+        "aminah_master.png"
+      ],
+      "qc": [
+        {
+          "label": "Kacamata emas bertali ada",
+          "done": false
+        },
+        {
+          "label": "Wajah sama dengan master",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/aminah-closeup/img_v1.jpg",
+          "note": "Google Flow · 16.03.28",
+          "addedAt": "2026-12-02T09:03:29.046Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/aminah-closeup/img_v1.jpg"
+    },
+    {
+      "id": "hasan-master",
+      "title": "hasan_master · Pak Hasan (turnaround)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Character turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. Pak Hasan, a 61-year-old Indonesian Muslim grandfather, lean build, sun-weathered brown skin, short grey hair, short neatly trimmed white-grey beard, kind tired eyes. Wearing a white knitted kopiah cap, a grey koko shirt under a plain green motorcycle rider jacket with reflective stripes and no logos, dark trousers and sandals. Full body shown in four poses side by side: front view, three-quarter view, side profile, back view. Same character, same outfit, consistent proportions in every pose. No text, no labels, no logos, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Kopiah rajut putih (bukan peci hitam)",
+          "done": false
+        },
+        {
+          "label": "Kostum sesuai sheet, tanpa logo/teks",
+          "done": false
+        },
+        {
+          "label": "Proporsi sama di 4 pose",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/hasan-master/img_v1.jpg",
+          "note": "Google Flow · 15.47.42",
+          "addedAt": "2026-12-02T08:47:42.460Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/hasan-master/img_v1.jpg"
+    },
+    {
+      "id": "hasan-closeup",
+      "title": "hasan_closeup · Pak Hasan (wajah depan + samping)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "[use hasan_master as reference] Head and shoulders close-up reference sheet of the same character Pak Hasan, 3D animated family-film style, soft even studio lighting, plain light grey background. Two views side by side at the same scale: front view on the left, side profile on the right. Neutral warm expression. His white knitted kopiah cap and short white-grey beard are clearly visible. Same face, consistent features in every view. No text, no labels.",
+      "motionPrompt": "",
+      "refs": [
+        "hasan_master.png"
+      ],
+      "qc": [
+        {
+          "label": "Kopiah rajut putih (bukan peci hitam)",
+          "done": false
+        },
+        {
+          "label": "Wajah sama dengan master",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/hasan-closeup/img_v1.jpg",
+          "note": "Google Flow · 16.04.28",
+          "addedAt": "2026-12-02T09:04:28.890Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/hasan-closeup/img_v1.jpg"
+    },
+    {
+      "id": "dimas-master",
+      "title": "dimas_master · Dimas (turnaround)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Character turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. Dimas, a 21-year-old Indonesian Muslim young man, slim, youthful face, thick black eyebrows, slightly messy wavy black hair, a small mole on the right side of his chin, light tan skin. Wearing an oversized maroon hoodie, black cargo pants, white sneakers and a plain orange courier backpack with no logos. Full body shown in four poses side by side: front view, three-quarter view, side profile, back view. Same character, same outfit, consistent proportions in every pose. No text, no labels, no logos, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Tahi lalat di dagu kanan ada",
+          "done": false
+        },
+        {
+          "label": "Kostum sesuai sheet, tanpa logo/teks",
+          "done": false
+        },
+        {
+          "label": "Proporsi sama di 4 pose",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/dimas-master/img_v1.jpg",
+          "note": "Google Flow · 15.48.41",
+          "addedAt": "2026-12-02T08:48:41.194Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/dimas-master/img_v1.jpg"
+    },
+    {
+      "id": "dimas-closeup",
+      "title": "dimas_closeup · Dimas (wajah depan + samping)",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "[use dimas_master as reference] Head and shoulders close-up reference sheet of the same character Dimas, 3D animated family-film style, soft even studio lighting, plain light grey background. Two views side by side at the same scale: front view on the left, side profile on the right. Neutral warm expression. The small mole on the right side of his chin is clearly visible. Same face, consistent features in every view. No text, no labels.",
+      "motionPrompt": "",
+      "refs": [
+        "dimas_master.png"
+      ],
+      "qc": [
+        {
+          "label": "Tahi lalat di dagu kanan ada",
+          "done": false
+        },
+        {
+          "label": "Wajah sama dengan master",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/dimas-closeup/img_v1.jpg",
+          "note": "Google Flow · 16.05.31",
+          "addedAt": "2026-12-02T09:05:31.933Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "",
+      "selectedImage": "aset/karakter/dimas-closeup/img_v1.jpg"
+    },
+    {
+      "id": "motor-dimas",
+      "title": "motor_dimas · motor matic Dimas",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Prop turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. A slightly worn matte black and dark grey automatic scooter (Indonesian 'motor matic'), with a black smartphone holder mounted on the handlebar, a small dent on the front fender, a plain white license plate with no readable text, no brand logos anywhere. Shown in three views side by side: front three-quarter view, side view, rear three-quarter view. Same vehicle, consistent details in every view. No people, no text, no labels, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Matic hitam-abu, dudukan HP di setang",
+          "done": false
+        },
+        {
+          "label": "Tanpa logo merek, pelat polos",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/motor-dimas/img_v1.jpg",
+          "note": "Google Flow · 17.10.18",
+          "addedAt": "2026-12-02T10:10:18.997Z"
+        },
+        {
+          "file": "aset/karakter/motor-dimas/img_v2.jpg",
+          "note": "Google Flow · 17.10.19",
+          "addedAt": "2026-12-02T10:10:19.850Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "Properti berulang",
+      "selectedImage": "aset/karakter/motor-dimas/img_v1.jpg"
+    },
+    {
+      "id": "motor-hasan",
+      "title": "motor_hasan · motor bebek ojol Pak Hasan",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Prop turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. An old but well-kept dark blue Indonesian underbone motorcycle ('motor bebek') used by an online motorcycle-taxi driver: a spare green helmet hanging on the rear seat hook, a small rear rack, a plain white license plate with no readable text, no brand logos anywhere. Shown in three views side by side: front three-quarter view, side view, rear three-quarter view. Same vehicle, consistent details in every view. No people, no text, no labels, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Motor bebek biru tua, helm hijau cadangan",
+          "done": false
+        },
+        {
+          "label": "Tanpa logo merek",
+          "done": false
+        }
+      ],
+      "images": [
+        {
+          "file": "aset/karakter/motor-hasan/img_v1.jpg",
+          "note": "Google Flow · 17.11.35",
+          "addedAt": "2026-12-02T10:11:35.398Z"
+        },
+        {
+          "file": "aset/karakter/motor-hasan/img_v2.jpg",
+          "note": "Google Flow · 17.11.36",
+          "addedAt": "2026-12-02T10:11:36.138Z"
+        }
+      ],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "Properti berulang",
+      "selectedImage": "aset/karakter/motor-hasan/img_v1.jpg"
+    },
+    {
+      "id": "gerobak-raka",
+      "title": "gerobak_raka · gerobak Kopi Raka",
+      "type": "still",
+      "screenText": "",
+      "imagePrompt": "Prop turnaround reference sheet, 3D animated family-film style, soft even studio lighting, plain light grey background. A rustic wooden coffee push-cart on two wheels with a small wooden roof rail, a hanging wooden sign carved with the words \"Kopi Raka\", glass jars of coffee beans and sugar, a silver kettle, a pour-over dripper, small glasses and stacked cans of condensed milk on top, a thermos on the side. Shown in three views side by side: front view, three-quarter view, side view. Same cart, consistent details in every view. No people, no other text, no watermark.",
+      "motionPrompt": "",
+      "refs": [],
+      "qc": [
+        {
+          "label": "Papan \"Kopi Raka\" terbaca benar",
+          "done": false
+        },
+        {
+          "label": "Ceret, dripper, toples, kaleng susu",
+          "done": false
+        }
+      ],
+      "images": [],
+      "takes": [],
+      "trimIn": 0,
+      "trimOut": 0,
+      "stillSec": 3,
+      "stillZoom": "in",
+      "aspect": "16:9",
+      "visual": "",
+      "voice": "",
+      "sfx": "",
+      "targetSec": 0,
+      "notes": "Properti berulang"
+    }
+  ],
+  "ending": {
+    "enabled": false,
+    "ayatAr": "",
+    "ayatId": "",
+    "surah": "",
+    "ctaTitle": "",
+    "ctaHighlight": "",
+    "ctaSub": "",
+    "button": "",
+    "store": "",
+    "ayatSec": 4,
+    "endSec": 3
+  },
+  "rev": 25
+}

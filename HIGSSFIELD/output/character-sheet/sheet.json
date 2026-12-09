@@ -1,0 +1,41 @@
+[
+  {
+    "created_at": "2026-11-27T08:53:58.853183Z",
+    "display_name": "GPT Image 2.6",
+    "id": "c4aba5dc-02fc-42a1-a655-2350cef6a16d",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_085358_c4aba5dc-02fc-42a1-a655-2350cef6a16d_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 2160,
+      "medias": [
+        {
+          "data": {
+            "id": "2ded0ab1-e1f6-4204-aad6-ee9acab2680f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/2ded0ab1-e1f6-4204-aad6-ee9acab2680f_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f2b70fc3-d334-42fb-966b-b8e7b420cf9f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/f2b70fc3-d334-42fb-966b-b8e7b420cf9f_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Professional character reference sheet of the exact same man shown in the reference photos. Preserve his identity precisely: same face shape, same skin tone, same short curly black hair, same black rectangular glasses, same thin mustache and chin beard, same ears and nose. Photorealistic studio photography, plain neutral mid-gray seamless background, soft even studio lighting, sharp focus on the face, natural skin texture, calm friendly expression with a slight closed-mouth smile.\nLayout: four equal-width vertical panels side by side, separated by thin white gutters, each panel the same size, no text, no labels, no numbers.\nPanel 1 (left): front view head-and-shoulders close-up, looking straight into the camera.\nPanel 2: three-quarter view head-and-shoulders close-up, head turned about 45 degrees to his left, eyes toward the camera.\nPanel 3: true side profile head-and-shoulders close-up facing left, showing the side of the glasses clearly.\nPanel 4 (right): full-body standing shot, front view, relaxed natural pose, arms at his sides, dark jeans and simple dark sneakers, face clearly visible.\nClothing in all panels: a plain maroon polo shirt with no logo, no embroidery and no microphone clipped on it. Glasses visible in every panel.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "4k",
+      "width": 3840
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_085358_c4aba5dc-02fc-42a1-a655-2350cef6a16d.png",
+    "status": "completed"
+  }
+]

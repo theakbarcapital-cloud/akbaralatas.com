@@ -1,0 +1,49 @@
+[
+  {
+    "created_at": "2026-11-27T09:32:47.146034Z",
+    "display_name": "GPT Image 2.6",
+    "id": "92f547fc-d76b-4ae0-98ea-b99832420536",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093247_92f547fc-d76b-4ae0-98ea-b99832420536_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "81e61c1b-aeab-45c6-a12f-8cc6421fb846",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/81e61c1b-aeab-45c6-a12f-8cc6421fb846_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "7b8c79a1-2b94-4895-a249-3e62e85e43ae",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/7b8c79a1-2b94-4895-a249-3e62e85e43ae_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f4f83f89-6d96-4bbe-a714-944eadc0d800",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/f4f83f89-6d96-4bbe-a714-944eadc0d800_resize.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 and Image 2 are real photographs of the man: copy his real face exactly, with real skin texture, visible pores, slight unevenness of skin tone, natural stubble, real hair strands, and his black rectangular glasses. Image 3 shows his face from a three-quarter angle. A real live-action film frame, shot on ARRI Alexa 35 with a 35mm lens, natural film grain, true-to-life proportions, natural relaxed expression (no exaggerated grin). World: a retro 1960s rocket mission control room with rows of consoles, dials and a big curved screen. He wears a headset and a maroon polo, about to slam a big round orange LAUNCH button with his palm, excited. On the big screen a small rocket with the word ADS painted on its side is lifting off with smoke, next to a rising line chart. Exactly one person. No other text except ADS on the rocket. No mirrors or reflections showing extra people. Not an illustration, not a 3D render, not CGI, no airbrushed or plastic skin, no beauty filter. No logos on clothing.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093247_92f547fc-d76b-4ae0-98ea-b99832420536.png",
+    "status": "completed"
+  }
+]

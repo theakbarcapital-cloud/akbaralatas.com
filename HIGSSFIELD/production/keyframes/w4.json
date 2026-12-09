@@ -1,0 +1,41 @@
+[
+  {
+    "created_at": "2026-11-27T09:33:34.395196Z",
+    "display_name": "GPT Image 2.6",
+    "id": "df4fbc63-44fb-49dc-a899-09305ecaff62",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093334_df4fbc63-44fb-49dc-a899-09305ecaff62_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "6bc9d5d9-29c3-4f0a-ae3a-ae92443319d7",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/6bc9d5d9-29c3-4f0a-ae3a-ae92443319d7.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "032ec14f-02e9-429a-b6e5-8017abd6e31a",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/032ec14f-02e9-429a-b6e5-8017abd6e31a.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Image 1 is the last frame of the previous shot: a real rocket marked ADS rising through the top center of the frame. Image 2 is the flat 2D cartoon world style to use. Create the first frame of the next shot for a match cut: the same rocket, now drawn as a flat 2D cartoon rocket with ADS on its side, in exactly the same position, size and angle in the frame as in Image 1, flying up through a bright pastel cartoon sky with fluffy cartoon clouds and a big cartoon sun at upper right. Below, at the bottom of the frame, just the tops of green cartoon hills and the top of a small cartoon castle. Clean modern vector animation style with bold outlines, exactly like Image 2. No people in this frame. No other text except ADS. 16:9.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_093334_df4fbc63-44fb-49dc-a899-09305ecaff62.png",
+    "status": "completed"
+  }
+]

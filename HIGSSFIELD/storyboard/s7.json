@@ -1,0 +1,33 @@
+[
+  {
+    "created_at": "2026-11-27T08:28:56.013805Z",
+    "display_name": "GPT Image 2.6",
+    "id": "89d3e36e-f54e-4cc2-b29c-3019244543c2",
+    "job_type": "gpt_image_2_6",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082856_89d3e36e-f54e-4cc2-b29c-3019244543c2_min.webp",
+    "params": {
+      "aspect_ratio": "16:9",
+      "height": 752,
+      "medias": [
+        {
+          "data": {
+            "id": "1bbd551a-1716-49b1-b12e-98799c7e41bd",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/1bbd551a-1716-49b1-b12e-98799c7e41bd.png"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "aurora-img-alpha",
+      "output_format": "png",
+      "prompt": "Use the man and the studio in the reference image: same face, same dark olive overshirt over black t-shirt, same warm wooden creator studio with shelves, plants and tungsten lamps. Cinematic film still, 16:9, realistic, warm color grade. Close-up of the original man looking directly into the camera with one eyebrow slightly raised and a knowing half-smile, as if asking the viewer a question. Behind him, out of focus, several identical copies of him are busy working. Shallow depth of field. No text, no captions, no logos, no mirrors or reflections showing extra people.",
+      "quality": "high",
+      "reference_elements": [],
+      "remove_bg": false,
+      "resolution": "1k",
+      "width": 1344
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3EUj4EaVQZUKs38HElKUW9WBrZA/hf_20261127_082856_89d3e36e-f54e-4cc2-b29c-3019244543c2.png",
+    "status": "completed"
+  }
+]
