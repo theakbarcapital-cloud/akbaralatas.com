@@ -7,3 +7,7 @@
 [submodule "TOOLS/IMAGESPROMPTER"]
 	path = TOOLS/IMAGESPROMPTER
 	url = https://github.com/belajarpakaiai25-admin/websitepromptimage.git
+[submodule "DASHBOARD KONTEN GENERATOR"]
+	path = DASHBOARD KONTEN GENERATOR
+	url = git@github.com:dev-sukashawarma/studioakbar.git
+	branch = drama-ustad-ai
